@@ -1,0 +1,16 @@
+@reference "#themes";
+
+.modal__container {
+  @apply flex w-full max-w-[440px] flex-col gap-[20px] bg-crystal p-[15px] rounded-[15px] scale-[0];
+}
+
+@media (max-width: theme('breakpoint.xxs')) {
+  .modal__container {
+    max-width: 100%;
+    margin: 0 20px;
+  }
+
+  .modal__title {
+    font-size: 1rem;
+  }
+}

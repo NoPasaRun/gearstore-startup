@@ -1,0 +1,126 @@
+services:
+  postgres:
+    container_name: gearstore-postgres
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 10s
+      retries: 5
+      start_period: 30s
+      timeout: 10s
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backup:/backup
+
+  backup:
+    container_name: gearstore-backup
+    image: prodrigestivill/postgres-backup-local
+    restart: always
+    user: postgres:postgres
+    volumes:
+        - ./backup:/backup
+    profiles: [prod]
+    links:
+        - postgres
+    depends_on:
+        - postgres
+    environment:
+        - POSTGRES_HOST=postgres
+        - POSTGRES_DB=${DB_NAME}
+        - POSTGRES_USER=${DB_USER}
+        - POSTGRES_PASSWORD=${DB_PASSWORD}
+        - POSTGRES_EXTRA_OPTS=-Z1 --schema=public --blobs
+        - SCHEDULE=@hourly
+        - BACKUP_ON_START=TRUE
+        - BACKUP_KEEP_DAYS=7
+        - BACKUP_KEEP_WEEKS=4
+        - BACKUP_KEEP_MONTHS=6
+        - BACKUP_DIR=/backup
+        - HEALTHCHECK_PORT=8800
+
+  redis:
+    container_name: gearstore-redis
+    image: redis:7
+    healthcheck:
+      test: [ "CMD-SHELL", "redis-cli ping | grep PONG" ]
+      interval: 1s
+      timeout: 3s
+      retries: 5
+    volumes:
+      - redis_data:/data
+
+  backend:
+    container_name: gearstore-backend
+    build: backend
+    restart: on-failure
+    env_file:
+      - ${STAGE}.env
+    environment:
+      - WATCHFILES_FORCE_POLLING=true
+    volumes:
+      - ./backend/app:/src
+      - tmp_data:/tmp:rw
+      - ./media:/media
+    depends_on:
+      redis:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    ports:
+      - ${BACKEND_PORT}:8000
+
+  telegram:
+    container_name: gearstore-telegram
+    build: telegram
+    restart: unless-stopped
+    volumes:
+      - ./telegram/app:/src
+    profiles: [prod]
+    env_file:
+      - ${STAGE}.env
+    ports:
+      - "${TELEGRAM_PORT}:5000"
+
+  frontend:
+    container_name: gearstore-frontend
+    build:
+      context: frontend
+      args:
+        STAGE: ${STAGE}
+        NEXT_PUBLIC_APP_DOMAIN: ${APP_DOMAIN}
+    env_file:
+      - ${STAGE}.env
+    volumes:
+      - ./frontend:/src
+      - ./frontend/node_modules:/src/node_modules
+    ports:
+      - ${FRONTEND_PORT}:3000
+
+  nginx:
+    container_name: gearstore-nginx
+    restart: on-failure
+    build: nginx
+    env_file:
+      - ${STAGE}.env
+    volumes:
+      - ./media:/media
+    profiles: [dev]
+    ports:
+      - 80:80
+    depends_on:
+      - frontend
+      - backend
+
+volumes:
+  postgres_data:
+  redis_data:
+  tmp_data:
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.18.0.0/16

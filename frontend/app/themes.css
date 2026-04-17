@@ -1,0 +1,24 @@
+@theme {
+  --breakpoint-xl: 1920px;
+  --breakpoint-l: 1600px;
+  --breakpoint-m: 1280px;
+  --breakpoint-s: 960px;
+  --breakpoint-xs: 640px;
+  --breakpoint-xxs: 480px;
+  --color-crystal: #fff;
+  --color-white: #efeff3;
+  --color-orange: #ff6f19;
+  --color-blue: #107ab0;
+  --color-black: #000;
+  --color-grey: #eaeaea;
+  --color-light-grey: rgba(234, 234, 234, 0.5);
+  --color-dark-grey: rgb(59, 63, 70);
+  --color-red: rgb(185, 28, 28);
+  --color-light-red: rgb(255, 245, 245);
+  --color-green: rgb(11, 175, 11);
+  --font-primary: 'Jost';
+}
+
+.color {
+    color: rgb(59, 63, 70);
+}

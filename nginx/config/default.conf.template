@@ -1,0 +1,24 @@
+upstream frontend_upstream {
+    server ${FRONTEND_HOST}:${FRONTEND_PORT};
+}
+
+upstream backend_upstream {
+    server ${BACKEND_HOST}:${BACKEND_PORT};
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name localhost;
+
+    set $media_root ${MEDIA_ROOT};
+
+    include /etc/nginx/routing.conf;
+
+    location /_next {
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_pass http://frontend_upstream;
+    }
+}

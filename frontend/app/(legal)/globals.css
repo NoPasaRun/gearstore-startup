@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    h2 {
+        @apply mb-[25px];
+    }
+
+    h3 {
+        @apply mb-[15px];
+    }
+
+    section {
+        @apply mb-[10px];
+    }
+}

@@ -1,0 +1,260 @@
+@reference "#themes";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  *,
+  *::after,
+  *::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    @apply select-none;
+  }
+
+  body {
+    @apply px-[80px] font-primary;
+    max-width: theme('breakpoint.xl');
+  }
+
+  @media (max-width: theme('breakpoint.s')) {
+    body {@apply px-[50px]}
+  }
+
+  @media (max-width: theme('breakpoint.xs')) {
+    body {@apply px-[25px]}
+  }
+
+  input[type="number"] {
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      appearance: none;
+    }
+    -moz-appearance: textfield;
+  }
+
+  button, input {
+    outline: none;
+    border: none;
+    font-family: theme('fontFamily.primary'), serif;
+
+    &:focus {
+      outline: none;
+    }
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active,
+  input:-webkit-autofill:focus-within {
+    -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+    box-shadow: 0 0 0 1000px transparent inset !important;
+    -webkit-text-fill-color: inherit !important;
+    background-color: inherit !important;
+    background-image: none !important;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  a,
+  button,
+  label {
+    cursor: pointer;
+  }
+
+  span, input, a, label {
+    display: inline-block;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 400;
+  }
+
+  @font-face {
+    font-family: theme('fontFamily.primary');
+    src: url('/fonts/Jost-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: theme('fontFamily.primary');
+    src: url('/fonts/Jost-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: theme('fontFamily.primary');
+    src: url('/fonts/Jost-Light.woff2') format('woff2'),
+         url('/fonts/Jost-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: theme('fontFamily.primary');
+    src: url('/fonts/Jost-Medium.woff2') format('woff2'),
+         url('/fonts/Jost-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: theme('fontFamily.primary');
+    src: url('/fonts/Jost-Regular.woff2') format('woff2'),
+         url('/fonts/Jost-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: theme('fontFamily.primary');
+    src: url('/fonts/Jost-SemiBold.woff2') format('woff2'),
+         url('/fonts/Jost-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-display: swap;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    padding: 13px 35px;
+    border-radius: 25px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+    @apply bg-grey;
+
+    &:hover,
+    .group:hover & {
+      background-color: theme('colors.orange');
+      color: theme('colors.white');
+    }
+
+    &:disabled {
+      pointer-events: none;
+      background-color: theme('colors.crystal');
+      color: theme('colors.dark-grey');
+    }
+  }
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  
+  border: 2px theme('colors.dark-grey') solid;
+  border-radius: 4px;
+  transition: all 0.2s;
+  
+  @apply group-has-[:checked]:bg-orange group-has-[:checked]:border-orange;
+
+  &::after {
+    content: '';
+    width: 7px;
+    height: 12px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+    margin-top: -2px; 
+    
+    opacity: 0; 
+  }
+  @apply group-has-[:checked]:after:opacity-100;
+}
+
+  .btn-secondary,
+  .btn-thirdly {
+      @apply max-w-fit bg-orange text-white hover:bg-grey hover:text-black text-[1.1rem];
+  }
+
+  .btn-thirdly {@apply bg-dark-grey}
+
+  .main-link {
+    @apply text-orange duration-200 hover:opacity-70 mx-[5px];
+  }
+
+  .shadow-overlay {
+    box-shadow: inset 0 0 10px 4px rgba(0, 0, 0, 0.25);
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -468px 0 }
+    100% { background-position: 468px 0 }
+  }
+
+  @keyframes full-rotation {
+    0% { rotate: 0deg }
+    100% { rotate: 360deg }
+  }
+
+  .animate-loading {
+    animation: full-rotation 1s linear infinite;
+  }
+
+  .animate-shimmer {
+    background: linear-gradient(to right, #f1f1f1 8%, #e1e1e1 18%, #f1f1f1 33%);
+    background-size: 800px 104px;
+    animation: shimmer 1.8s ease-in-out infinite;
+  }
+
+  .custom-scrollbar {
+    -webkit-overflow-scrolling: touch;
+    &::-webkit-scrollbar {height: 5px;}
+    &::-webkit-scrollbar-track {background: transparent;}
+
+    &::-webkit-scrollbar-thumb {
+      background: rgba(var(--dark-grey-rgb, 100, 100, 100), 0.2);
+      border-radius: 10px;
+      transition: background 0.2s ease;
+    }
+
+    &&:hover::-webkit-scrollbar-thumb {
+      background: rgba(var(--dark-grey-rgb, 100, 100, 100), 0.4);
+    }
+
+    scrollbar-width: thin;
+    scrollbar-color: rgba(100, 100, 100, 0.2) transparent;
+  }
+
+  @media (max-width: theme('breakpoint.xxs')) {
+    .btn-primary {@apply py-[10px] px-[20px] text-[0.9rem]}
+  }
+}
+
+@layer utilities {
+
+  .flex-center {
+    @apply flex justify-center items-center;
+  }
+
+  .arrow {
+    @apply aspect-square duration-200 border-t-3 border-r-3 w-[30%] translate-x-[-15%] rounded-[2px];
+  }
+
+  .circle {
+    @apply aspect-square rounded-full;
+  }
+
+  .expand {
+    @apply border-[2px] border-dark-grey duration-200;
+  }
+
+  .z-under {z-index: -5}
+  .z-low {z-index: 5}
+  .z-high {z-index: 8}
+  .z-top {z-index: 10}
+}

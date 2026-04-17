@@ -1,0 +1,1142 @@
+[
+  {
+    "name": "Запчасти",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 93
+  },
+  {
+    "name": "Для автомобилей",
+    "score": 0,
+    "parent_type_id": 93,
+    "id": 101
+  },
+  {
+    "name": "Автосвет",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 126
+  },
+  {
+    "name": "Автомобиль на запчасти",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 127
+  },
+  {
+    "name": "Аккумуляторы",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 128
+  },
+  {
+    "name": "Двигатель",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 129
+  },
+  {
+    "name": "Блок цилиндров, головка, картер",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 178
+  },
+  {
+    "name": "Вакуумная система",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 179
+  },
+  {
+    "name": "Впускная система",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 180
+  },
+  {
+    "name": "Генераторы, стартеры",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 181
+  },
+  {
+    "name": "Двигатель в сборе",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 182
+  },
+  {
+    "name": "Катушка зажигания, свечи, электрика",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 183
+  },
+  {
+    "name": "Клапанная крышка",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 184
+  },
+  {
+    "name": "Коленвал, маховик",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 185
+  },
+  {
+    "name": "Коллекторы",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 186
+  },
+  {
+    "name": "Крепление двигателя",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 187
+  },
+  {
+    "name": "Масляный насос, система смазки",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 188
+  },
+  {
+    "name": "Патрубки вентиляции",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 189
+  },
+  {
+    "name": "Поршни, шатуны, кольца",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 190
+  },
+  {
+    "name": "Приводные ремни, натяжители",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 191
+  },
+  {
+    "name": "Прокладки и ремкомплекты",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 192
+  },
+  {
+    "name": "Ремни, цепи, элементы ГРМ",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 193
+  },
+  {
+    "name": "Турбины, компрессоры",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 194
+  },
+  {
+    "name": "Электродвигатели и компоненты",
+    "score": 0,
+    "parent_type_id": 129,
+    "id": 195
+  },
+  {
+    "name": "Кузов",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 130
+  },
+  {
+    "name": "Бамперы",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 196
+  },
+  {
+    "name": "Брызговики",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 197
+  },
+  {
+    "name": "Двери",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 198
+  },
+  {
+    "name": "Заглушки",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 199
+  },
+  {
+    "name": "Замки",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 200
+  },
+  {
+    "name": "Защита",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 201
+  },
+  {
+    "name": "Зеркала",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 202
+  },
+  {
+    "name": "Кабина",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 203
+  },
+  {
+    "name": "Капот",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 204
+  },
+  {
+    "name": "Комплект обвеса",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 205
+  },
+  {
+    "name": "Комплекты для рестайлинга",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 206
+  },
+  {
+    "name": "Крепления",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 207
+  },
+  {
+    "name": "Крылья и арки",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 208
+  },
+  {
+    "name": "Крыша",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 209
+  },
+  {
+    "name": "Крышка, дверь багажника",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 210
+  },
+  {
+    "name": "Кузов по частям",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 211
+  },
+  {
+    "name": "Кузов целиком",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 212
+  },
+  {
+    "name": "Лонжероны и усилители кузова",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 213
+  },
+  {
+    "name": "Лючок бензобака",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 214
+  },
+  {
+    "name": "Молдинги, накладки, спойлеры",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 215
+  },
+  {
+    "name": "Пороги",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 216
+  },
+  {
+    "name": "Рама",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 217
+  },
+  {
+    "name": "Решетка радиатора",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 218
+  },
+  {
+    "name": "Стойка кузова",
+    "score": 0,
+    "parent_type_id": 130,
+    "id": 219
+  },
+  {
+    "name": "Подвеска",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 131
+  },
+  {
+    "name": "Рулевое управление",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 132
+  },
+  {
+    "name": "Салон",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 133
+  },
+  {
+    "name": "Система охлаждения",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 134
+  },
+  {
+    "name": "Стёкла",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 135
+  },
+  {
+    "name": "Топливная и выхлопная системы",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 136
+  },
+  {
+    "name": "Тормозная система",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 137
+  },
+  {
+    "name": "Трансмиссия и привод",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 138
+  },
+  {
+    "name": "КПП в сборе",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 220
+  },
+  {
+    "name": "Корпус КПП",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 221
+  },
+  {
+    "name": "Дифференциал",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 222
+  },
+  {
+    "name": "Валы, муфты, шестерни и подшипники КПП",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 223
+  },
+  {
+    "name": "Фрикционы КПП",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 224
+  },
+  {
+    "name": "Прокладки и уплотнения КПП",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 225
+  },
+  {
+    "name": "Крепёж КПП",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 226
+  },
+  {
+    "name": "Приводные валы, полуоси и ШРУСы",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 227
+  },
+  {
+    "name": "Сцепление",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 228
+  },
+  {
+    "name": "Электронное управление КПП",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 229
+  },
+  {
+    "name": "Переключение передач",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 230
+  },
+  {
+    "name": "Система смазки и охлаждения КПП",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 231
+  },
+  {
+    "name": "Карданная передача",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 232
+  },
+  {
+    "name": "Раздаточная коробка",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 233
+  },
+  {
+    "name": "Муфта полного привода",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 234
+  },
+  {
+    "name": "Мосты и редукторы",
+    "score": 0,
+    "parent_type_id": 138,
+    "id": 235
+  },
+  {
+    "name": "Электрооборудование",
+    "score": 0,
+    "parent_type_id": 101,
+    "id": 139
+  },
+  {
+    "name": "Аксессуары",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 94
+  },
+  {
+    "name": "Щётки стеклоочистителя",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 102
+  },
+  {
+    "name": "Лобовое стекло",
+    "score": 0,
+    "parent_type_id": 102,
+    "id": 140
+  },
+  {
+    "name": "Бескаркасная",
+    "score": 0,
+    "parent_type_id": 140,
+    "id": 239
+  },
+  {
+    "name": "Каркасная",
+    "score": 0,
+    "parent_type_id": 140,
+    "id": 237
+  },
+  {
+    "name": "Гибридная",
+    "score": 0,
+    "parent_type_id": 140,
+    "id": 238
+  },
+  {
+    "name": "Заднее стекло",
+    "score": 0,
+    "parent_type_id": 102,
+    "id": 141
+  },
+  {
+    "name": "Бескаркасная",
+    "score": 0,
+    "parent_type_id": 141,
+    "id": 236
+  },
+  {
+    "name": "Каркасная",
+    "score": 0,
+    "parent_type_id": 141,
+    "id": 240
+  },
+  {
+    "name": "Гибридная",
+    "score": 0,
+    "parent_type_id": 141,
+    "id": 241
+  },
+  {
+    "name": "Защита и декор",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 103
+  },
+  {
+    "name": "Для фар, порогов и бамперов",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 142
+  },
+  {
+    "name": "Для фар",
+    "score": 0,
+    "parent_type_id": 142,
+    "id": 242
+  },
+  {
+    "name": "Для порогов",
+    "score": 0,
+    "parent_type_id": 142,
+    "id": 243
+  },
+  {
+    "name": "Для бамперов",
+    "score": 0,
+    "parent_type_id": 142,
+    "id": 244
+  },
+  {
+    "name": "Наклейки, шильдики и значки",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 143
+  },
+  {
+    "name": "Дефлекторы",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 144
+  },
+  {
+    "name": "Окна",
+    "score": 0,
+    "parent_type_id": 144,
+    "id": 245
+  },
+  {
+    "name": "Капот",
+    "score": 0,
+    "parent_type_id": 144,
+    "id": 246
+  },
+  {
+    "name": "Передние стекла",
+    "score": 0,
+    "parent_type_id": 144,
+    "id": 247
+  },
+  {
+    "name": "Задние стекла",
+    "score": 0,
+    "parent_type_id": 144,
+    "id": 248
+  },
+  {
+    "name": "Боковые зеркала",
+    "score": 0,
+    "parent_type_id": 144,
+    "id": 249
+  },
+  {
+    "name": "Радиатор",
+    "score": 0,
+    "parent_type_id": 144,
+    "id": 250
+  },
+  {
+    "name": "Для картера и КПП",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 145
+  },
+  {
+    "name": "Адсорбера",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 251
+  },
+  {
+    "name": "Дифференциала",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 252
+  },
+  {
+    "name": "Картера двигателя",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 253
+  },
+  {
+    "name": "Кислородного датчика",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 254
+  },
+  {
+    "name": "Коробки передач",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 255
+  },
+  {
+    "name": "Радиатора",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 256
+  },
+  {
+    "name": "Раздаточной коробки",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 257
+  },
+  {
+    "name": "Редуктора рулевых тяг",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 258
+  },
+  {
+    "name": "Топливного бака",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 259
+  },
+  {
+    "name": "Топливных трубок",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 260
+  },
+  {
+    "name": "Трубок кондиционера",
+    "score": 0,
+    "parent_type_id": 145,
+    "id": 261
+  },
+  {
+    "name": "Брызговики и подкрылки",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 146
+  },
+  {
+    "name": "Спереди",
+    "score": 0,
+    "parent_type_id": 146,
+    "id": 262
+  },
+  {
+    "name": "Сзади",
+    "score": 0,
+    "parent_type_id": 146,
+    "id": 263
+  },
+  {
+    "name": "Рамки номерного знака",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 147
+  },
+  {
+    "name": "Силовые бамперы и пороги",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 148
+  },
+  {
+    "name": "Задний бампер",
+    "score": 0,
+    "parent_type_id": 148,
+    "id": 264
+  },
+  {
+    "name": "Калитка запасного колеса",
+    "score": 0,
+    "parent_type_id": 148,
+    "id": 265
+  },
+  {
+    "name": "Передний бампер",
+    "score": 0,
+    "parent_type_id": 148,
+    "id": 266
+  },
+  {
+    "name": "Площадка под лебедку",
+    "score": 0,
+    "parent_type_id": 148,
+    "id": 267
+  },
+  {
+    "name": "Пороги силовые",
+    "score": 0,
+    "parent_type_id": 148,
+    "id": 268
+  },
+  {
+    "name": "Утеплители",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 149
+  },
+  {
+    "name": "Дополнительный свет",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 150
+  },
+  {
+    "name": "Шноркели",
+    "score": 0,
+    "parent_type_id": 103,
+    "id": 151
+  },
+  {
+    "name": "Для салона",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 104
+  },
+  {
+    "name": "Коврики",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 152
+  },
+  {
+    "name": "Ворсовые коврики в салон",
+    "score": 0,
+    "parent_type_id": 152,
+    "id": 269
+  },
+  {
+    "name": "Ворсовые коврики в багажник",
+    "score": 0,
+    "parent_type_id": 152,
+    "id": 270
+  },
+  {
+    "name": "Коврики в салон",
+    "score": 0,
+    "parent_type_id": 152,
+    "id": 271
+  },
+  {
+    "name": "Коврики в багажник",
+    "score": 0,
+    "parent_type_id": 152,
+    "id": 272
+  },
+  {
+    "name": "3D коврики",
+    "score": 0,
+    "parent_type_id": 152,
+    "id": 273
+  },
+  {
+    "name": "5D коврики",
+    "score": 0,
+    "parent_type_id": 152,
+    "id": 274
+  },
+  {
+    "name": "Чехлы и накидки",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 153
+  },
+  {
+    "name": "Чехол на сиденье",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 275
+  },
+  {
+    "name": "Накидка на сиденье",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 276
+  },
+  {
+    "name": "Чехол на подлокотник",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 277
+  },
+  {
+    "name": "Защита на спинку сиденья",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 278
+  },
+  {
+    "name": "Накидка на сиденье с подогревом",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 279
+  },
+  {
+    "name": "Чехол на подголовник",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 280
+  },
+  {
+    "name": "Накидка на детское автокресло",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 281
+  },
+  {
+    "name": "Накидка на двери автомобиля",
+    "score": 0,
+    "parent_type_id": 153,
+    "id": 282
+  },
+  {
+    "name": "Ключи и брелоки",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 154
+  },
+  {
+    "name": "Шторки",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 155
+  },
+  {
+    "name": "Сумки и органайзеры",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 156
+  },
+  {
+    "name": "Оплётка на руль",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 157
+  },
+  {
+    "name": "Подлокотники",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 158
+  },
+  {
+    "name": "Держатели для телефона",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 159
+  },
+  {
+    "name": "Ручки КПП",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 160
+  },
+  {
+    "name": "Автохолодильники",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 161
+  },
+  {
+    "name": "Ароматизаторы",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 162
+  },
+  {
+    "name": "Шумо- и виброизоляция",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 163
+  },
+  {
+    "name": "Тонировка",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 164
+  },
+  {
+    "name": "Другое",
+    "score": 0,
+    "parent_type_id": 104,
+    "id": 165
+  },
+  {
+    "name": "Для колёс",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 105
+  },
+  {
+    "name": "Для мото- и водного транспорта",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 106
+  },
+  {
+    "name": "Усилители",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 107
+  },
+  {
+    "name": "Универсальный",
+    "score": 0,
+    "parent_type_id": 107,
+    "id": 166
+  },
+  {
+    "name": "Штатный",
+    "score": 0,
+    "parent_type_id": 107,
+    "id": 167
+  },
+  {
+    "name": "Переходные рамки",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 108
+  },
+  {
+    "name": "Короба и подиумы",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 109
+  },
+  {
+    "name": "Аксессуары для автоакустики",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 110
+  },
+  {
+    "name": "Другое",
+    "score": 0,
+    "parent_type_id": 94,
+    "id": 111
+  },
+  {
+    "name": "Багажники и фаркопы",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 95
+  },
+  {
+    "name": "Поперечные дуги и комплектующие",
+    "score": 0,
+    "parent_type_id": 95,
+    "id": 112
+  },
+  {
+    "name": "Рейлинги на крышу",
+    "score": 0,
+    "parent_type_id": 95,
+    "id": 113
+  },
+  {
+    "name": "Фаркопы и комплектующие",
+    "score": 0,
+    "parent_type_id": 95,
+    "id": 114
+  },
+  {
+    "name": "Крепления для перевозки велосипедов и лыж",
+    "score": 0,
+    "parent_type_id": 95,
+    "id": 115
+  },
+  {
+    "name": "Экспедиционные багажники",
+    "score": 0,
+    "parent_type_id": 95,
+    "id": 116
+  },
+  {
+    "name": "Автобоксы",
+    "score": 0,
+    "parent_type_id": 95,
+    "id": 117
+  },
+  {
+    "name": "КУНГ",
+    "score": 0,
+    "parent_type_id": 95,
+    "id": 118
+  },
+  {
+    "name": "Инструменты",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 96
+  },
+  {
+    "name": "Прицепы",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 97
+  },
+  {
+    "name": "Бортовые",
+    "score": 0,
+    "parent_type_id": 97,
+    "id": 119
+  },
+  {
+    "name": "Да",
+    "score": 0,
+    "parent_type_id": 119,
+    "id": 168
+  },
+  {
+    "name": "Нет",
+    "score": 0,
+    "parent_type_id": 119,
+    "id": 169
+  },
+  {
+    "name": "Эвакуаторы",
+    "score": 0,
+    "parent_type_id": 97,
+    "id": 120
+  },
+  {
+    "name": "Запчасти и комплектующие",
+    "score": 0,
+    "parent_type_id": 97,
+    "id": 121
+  },
+  {
+    "name": "Борта",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 170
+  },
+  {
+    "name": "Кузовные запчасти",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 171
+  },
+  {
+    "name": "Крепление",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 172
+  },
+  {
+    "name": "Опорные колеса и стойки",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 173
+  },
+  {
+    "name": "Электроника и свет",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 174
+  },
+  {
+    "name": "Тенты и крышки",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 175
+  },
+  {
+    "name": "Сцепное устройство",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 176
+  },
+  {
+    "name": "Детали подвески",
+    "score": 0,
+    "parent_type_id": 121,
+    "id": 177
+  },
+  {
+    "name": "Противоугонные устройства",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 98
+  },
+  {
+    "name": "Автосигнализации",
+    "score": 0,
+    "parent_type_id": 98,
+    "id": 122
+  },
+  {
+    "name": "Иммобилайзеры",
+    "score": 0,
+    "parent_type_id": 98,
+    "id": 123
+  },
+  {
+    "name": "Механические блокираторы",
+    "score": 0,
+    "parent_type_id": 98,
+    "id": 124
+  },
+  {
+    "name": "Спутниковые системы",
+    "score": 0,
+    "parent_type_id": 98,
+    "id": 125
+  },
+  {
+    "name": "Шины, диски и колёса",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 99
+  },
+  {
+    "name": "Экипировка",
+    "score": 0,
+    "parent_type_id": null,
+    "id": 100
+  }
+]

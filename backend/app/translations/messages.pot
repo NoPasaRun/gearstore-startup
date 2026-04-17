@@ -1,0 +1,270 @@
+# Translations template for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-01-29 22:21+0300\n"
+"PO-Revision-Date: 2026-01-29 22:30+0300\n"
+"Last-Translator: Gemini <ai@google.com>\n"
+"Language: ru\n"
+"Language-Team: Russian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: backend/app/modules/auth/routes.py:39
+msgid "Incorrect email or password"
+msgstr "Неверный email или пароль"
+
+#: backend/app/modules/auth/routes.py:73
+msgid "You're not allowed to update phone for now."
+msgstr "На данный момент вам запрещено обновлять номер телефона."
+
+#: backend/app/modules/auth/routes.py:78
+msgid "This phone number has already been registered"
+msgstr "Этот номер телефона уже зарегистрирован"
+
+#: backend/app/modules/auth/routes.py:105
+#, python-brace-format
+msgid ""
+"Code has already been sent. Await {seconds} seconds before receiving "
+"another."
+msgstr "Код уже отправлен. Подождите {seconds} сек. перед повторным запросом."
+
+#: backend/app/modules/auth/routes.py:142
+msgid "Code has been expired"
+msgstr "Срок действия кода истек"
+
+#: backend/app/modules/auth/routes.py:150
+msgid "Verification code is invalid"
+msgstr "Неверный код подтверждения"
+
+#: backend/app/modules/auth/schemes.py:23
+msgid "Phone number should match template: +7(XXX)XXX-XX-XX"
+msgstr "Номер телефона должен соответствовать шаблону: +7(XXX)XXX-XX-XX"
+
+#: backend/app/modules/car/routes.py:55
+msgid "This brand doesn't exist or this model does not belong to this brand"
+msgstr "Этой марки не существует или модель не принадлежит этой марке"
+
+#: backend/app/modules/chat/routes.py:98
+msgid "Unable to block chat"
+msgstr "Не удалось заблокировать чат"
+
+#: backend/app/modules/chat/routes.py:115
+msgid "Unable to unblock chat"
+msgstr "Не удалось разблокировать чат"
+
+#: backend/app/modules/chat/routes.py:133
+msgid "Either you or remote profile blocked chat"
+msgstr "Чат заблокирован вами или другим пользователем"
+
+#: backend/app/modules/chat/routes.py:142
+msgid "Couldn't create message"
+msgstr "Не удалось создать сообщение"
+
+#: backend/app/modules/chat/schemes.py:25
+msgid "Invalid attachment type"
+msgstr "Недопустимый тип вложения"
+
+#: backend/app/modules/garage/routes.py:47
+msgid "This car can't be added to profile's garage"
+msgstr "Этот автомобиль нельзя добавить в гараж профиля"
+
+#: backend/app/modules/garage/routes.py:69
+msgid "This car can't be deleted from profile's garage"
+msgstr "Этот автомобиль нельзя удалить из гаража профиля"
+
+#: backend/app/modules/notification/routes.py:36
+msgid "Not enough permissions"
+msgstr "Недостаточно прав"
+
+#: backend/app/modules/notification/tasks.py:13
+#, python-brace-format
+msgid "Unread messages: {count}!"
+msgstr "Непрочитанных сообщений: {count}!"
+
+#: backend/app/modules/notification/tasks.py:59
+msgid "Someone interested about your product!"
+msgstr "Кто-то интересуется вашим товаром!"
+
+#: backend/app/modules/product/routes.py:72
+msgid "This product can't be created"
+msgstr "Не удалось создать этот товар"
+
+#: backend/app/modules/product/routes.py:88
+#: backend/app/modules/product/routes.py:111
+msgid "You have not enough permissions"
+msgstr "У вас недостаточно прав"
+
+#: backend/app/modules/product/routes.py:95
+msgid "Can't update this product"
+msgstr "Не удалось обновить этот товар"
+
+#: backend/app/modules/product/routes.py:116
+msgid "Can't delete this product"
+msgstr "Не удалось удалить этот товар"
+
+#: backend/app/modules/product/routes.py:261
+msgid "Too many complaints"
+msgstr "Слишком много жалоб"
+
+#: backend/app/modules/product/routes.py:271
+msgid "Can't add complaint to this product"
+msgstr "Не удалось добавить жалобу к этому товару"
+
+#: backend/app/modules/product/routes.py:285
+msgid "You can't add image to other products"
+msgstr "Вы не можете добавлять изображения к чужим товарам"
+
+#: backend/app/modules/product/routes.py:290
+msgid "Can't add images to this product. Limit has been exceeded"
+msgstr "Не удалось добавить изображения. Лимит превышен"
+
+#: backend/app/modules/product/routes.py:301
+msgid "Can't add image to this product"
+msgstr "Не удалось добавить изображение к этому товару"
+
+#: backend/app/modules/product/routes.py:315
+msgid "You can't delete image from other products"
+msgstr "Вы не можете удалять изображения у чужих товаров"
+
+#: backend/app/modules/product/routes.py:321
+msgid "Can't delete image from this product. One image must exist at least"
+msgstr "Не удалось удалить изображение. Должно остаться хотя бы одно"
+
+#: backend/app/modules/product/routes.py:332
+msgid "Can't delete images from this product"
+msgstr "Не удалось удалить изображения из этого товара"
+
+#: backend/app/modules/profile/models.py:26
+#, python-brace-format
+msgid "{days} until deactivation!"
+msgstr "До деактивации осталось {days} дн.!"
+
+#: backend/app/modules/profile/routes.py:60
+#: backend/app/modules/profile/routes.py:146
+msgid "City not found"
+msgstr "Город не найден"
+
+#: backend/app/modules/profile/routes.py:74
+msgid "Email or phone can't be registered"
+msgstr "Email или телефон не могут быть зарегистрированы"
+
+#: backend/app/modules/profile/routes.py:92
+msgid "Business profile can't be registered"
+msgstr "Бизнес-профиль не может быть зарегистрирован"
+
+#: backend/app/modules/profile/routes.py:104
+msgid "Email not found"
+msgstr "Email не найден"
+
+#: backend/app/modules/profile/routes.py:119
+msgid "Password drop"
+msgstr "Сброс пароля"
+
+#: backend/app/modules/profile/routes.py:126
+msgid "Your email client does not support HTML. Please, follow the link: "
+msgstr "Ваш почтовый клиент не поддерживает HTML. Пожалуйста, перейдите по ссылке: "
+
+#: backend/app/modules/profile/routes.py:160
+#: backend/app/modules/profile/routes.py:182
+#: backend/app/utils/validators.py:101
+msgid "Client or server error"
+msgstr "Ошибка клиента или сервера"
+
+#: backend/app/modules/profile/routes.py:174
+msgid "You have no business account yet"
+msgstr "У вас еще нет бизнес-аккаунта"
+
+#: backend/app/modules/profile/routes.py:195
+#: backend/app/modules/profile/routes.py:215
+#: backend/app/utils/dependencies.py:63
+msgid "Profile not found"
+msgstr "Профиль не найден"
+
+#: backend/app/modules/profile/routes.py:222
+msgid "Password can't be changed"
+msgstr "Не удалось изменить пароль"
+
+#: backend/app/modules/profile/schemes.py:38
+#: backend/app/modules/profile/schemes.py:60
+msgid "Token is not valid"
+msgstr "Токен недействителен"
+
+#: backend/app/modules/profile/tasks.py:35
+msgid "Email confirmation"
+msgstr "Подтверждение Email"
+
+#: backend/app/modules/profile/tasks.py:44
+msgid "Your email client does not support HTML. Follow the link: "
+msgstr "Ваш почтовый клиент не поддерживает HTML. Перейдите по ссылке: "
+
+#: backend/app/modules/subscription/models.py:23
+msgid "Subscription is over. Please, update)"
+msgstr "Подписка закончилась. Пожалуйста, обновите)"
+
+#: backend/app/service/middleware/routes.py:42
+msgid "Rate limit exceeded. Please try again later."
+msgstr "Превышен лимит запросов. Пожалуйста, попробуйте позже."
+
+#: backend/app/service/middleware/routes.py:102
+msgid "Server error"
+msgstr "Ошибка сервера"
+
+#: backend/app/service/verification/base.py:20
+msgid "Token has been expired."
+msgstr "Срок действия токена истек."
+
+#: backend/app/service/verification/base.py:22
+msgid "Invalid token."
+msgstr "Неверный токен."
+
+#: backend/app/utils/dependencies.py:30
+msgid "Client auth token not found"
+msgstr "Токен авторизации клиента не найден"
+
+#: backend/app/utils/dependencies.py:37
+msgid "Server auth token not found"
+msgstr "Серверный токен авторизации не найден"
+
+#: backend/app/utils/dependencies.py:72
+msgid "Development admin panel only for admins"
+msgstr "Панель администратора доступна только админам"
+
+#: backend/app/utils/dependencies.py:95
+msgid "Product not found"
+msgstr "Товар не найден"
+
+#: backend/app/utils/dependencies.py:108
+msgid "Car brand not found"
+msgstr "Марка автомобиля не найдена"
+
+#: backend/app/utils/dependencies.py:121
+msgid "Car model not found"
+msgstr "Модель автомобиля не найдена"
+
+#: backend/app/utils/dependencies.py:134
+msgid "Car not found"
+msgstr "Автомобиль не найден"
+
+#: backend/app/utils/dependencies.py:154
+msgid "Notification not found"
+msgstr "Уведомление не найдено"
+
+#: backend/app/utils/validators.py:36 backend/app/utils/validators.py:55
+msgid "Invalid images"
+msgstr "Недопустимые изображения"
+
+#: backend/app/utils/validators.py:41 backend/app/utils/validators.py:60
+msgid "Not base64 string"
+msgstr "Строка не является base64"
+
+#: backend/app/utils/validators.py:96
+msgid "Video nor audio is valid"
+msgstr "Видео или аудио невалидны"

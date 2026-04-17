@@ -1,0 +1,34 @@
+@reference "#themes";
+
+.footer_nav__item {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+}
+
+.footer_nav__link {
+    padding: 10px;
+    transition-duration: 0.3s;
+    border-radius: 5px;
+    text-align: center;
+    flex-grow: 1;
+    min-width: max-content;
+
+    &:hover {
+        @apply bg-light-grey
+    }
+}
+
+.nav__list {
+    @apply flex pb-[30px] text-[0.9rem] gap-[20px];
+}
+
+@media (max-width: theme('breakpoint.s')) {
+    .nav__list {@apply text-[0.8rem]}
+}
+
+@media (max-width: theme('breakpoint.xs')) {
+    .nav__list {
+        @apply flex-col gap-[10px] text-[1rem]
+    }
+}

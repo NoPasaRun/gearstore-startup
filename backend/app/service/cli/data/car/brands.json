@@ -1,0 +1,778 @@
+[
+    {
+        "id": 1,
+        "name": "Abarth"
+    },
+    {
+        "id": 2,
+        "name": "Acura"
+    },
+    {
+        "id": 3,
+        "name": "Adler"
+    },
+    {
+        "id": 4,
+        "name": "Aito"
+    },
+    {
+        "id": 5,
+        "name": "Aixam"
+    },
+    {
+        "id": 6,
+        "name": "Alfa Romeo"
+    },
+    {
+        "id": 7,
+        "name": "Alpina"
+    },
+    {
+        "id": 8,
+        "name": "Ambertruck"
+    },
+    {
+        "id": 9,
+        "name": "Arcfox"
+    },
+    {
+        "id": 10,
+        "name": "Asia"
+    },
+    {
+        "id": 11,
+        "name": "Aston Martin"
+    },
+    {
+        "id": 12,
+        "name": "Audi"
+    },
+    {
+        "id": 13,
+        "name": "Aurus"
+    },
+    {
+        "id": 14,
+        "name": "Austin"
+    },
+    {
+        "id": 15,
+        "name": "Avatr"
+    },
+    {
+        "id": 16,
+        "name": "BAIC"
+    },
+    {
+        "id": 17,
+        "name": "Bajaj"
+    },
+    {
+        "id": 18,
+        "name": "BAW"
+    },
+    {
+        "id": 19,
+        "name": "Belgee"
+    },
+    {
+        "id": 20,
+        "name": "Bentley"
+    },
+    {
+        "id": 21,
+        "name": "BMW"
+    },
+    {
+        "id": 22,
+        "name": "Borgward"
+    },
+    {
+        "id": 23,
+        "name": "Brilliance"
+    },
+    {
+        "id": 24,
+        "name": "Bugatti"
+    },
+    {
+        "id": 25,
+        "name": "Buick"
+    },
+    {
+        "id": 26,
+        "name": "BYD"
+    },
+    {
+        "id": 27,
+        "name": "Cadillac"
+    },
+    {
+        "id": 28,
+        "name": "Changan"
+    },
+    {
+        "id": 29,
+        "name": "CHERY"
+    },
+    {
+        "id": 30,
+        "name": "Chevrolet"
+    },
+    {
+        "id": 31,
+        "name": "Chrysler"
+    },
+    {
+        "id": 32,
+        "name": "Citroen"
+    },
+    {
+        "id": 33,
+        "name": "Cupra"
+    },
+    {
+        "id": 34,
+        "name": "Dacia"
+    },
+    {
+        "id": 35,
+        "name": "Daewoo"
+    },
+    {
+        "id": 36,
+        "name": "Daihatsu"
+    },
+    {
+        "id": 37,
+        "name": "Daimler"
+    },
+    {
+        "id": 38,
+        "name": "Datsun"
+    },
+    {
+        "id": 39,
+        "name": "Delage"
+    },
+    {
+        "id": 40,
+        "name": "Denza"
+    },
+    {
+        "id": 41,
+        "name": "Derways"
+    },
+    {
+        "id": 42,
+        "name": "Dodge"
+    },
+    {
+        "id": 43,
+        "name": "Dongfeng"
+    },
+    {
+        "id": 44,
+        "name": "Doninvest"
+    },
+    {
+        "id": 45,
+        "name": "DS"
+    },
+    {
+        "id": 46,
+        "name": "DW Hower"
+    },
+    {
+        "id": 47,
+        "name": "Eagle"
+    },
+    {
+        "id": 48,
+        "name": "Evolute"
+    },
+    {
+        "id": 49,
+        "name": "Exeed"
+    },
+    {
+        "id": 50,
+        "name": "Facel Vega"
+    },
+    {
+        "id": 51,
+        "name": "FAW"
+    },
+    {
+        "id": 52,
+        "name": "Ferrari"
+    },
+    {
+        "id": 53,
+        "name": "Fiat"
+    },
+    {
+        "id": 54,
+        "name": "Ford"
+    },
+    {
+        "id": 55,
+        "name": "Forthing"
+    },
+    {
+        "id": 56,
+        "name": "Foton"
+    },
+    {
+        "id": 57,
+        "name": "GAC"
+    },
+    {
+        "id": 58,
+        "name": "GAC Aion"
+    },
+    {
+        "id": 59,
+        "name": "GAC Trumpchi"
+    },
+    {
+        "id": 60,
+        "name": "Geely"
+    },
+    {
+        "id": 61,
+        "name": "Genesis"
+    },
+    {
+        "id": 62,
+        "name": "Geo"
+    },
+    {
+        "id": 63,
+        "name": "GMC"
+    },
+    {
+        "id": 64,
+        "name": "Great Wall"
+    },
+    {
+        "id": 65,
+        "name": "Hafei"
+    },
+    {
+        "id": 66,
+        "name": "Haima"
+    },
+    {
+        "id": 67,
+        "name": "Haval"
+    },
+    {
+        "id": 68,
+        "name": "Hawtai"
+    },
+    {
+        "id": 69,
+        "name": "HiPhi"
+    },
+    {
+        "id": 70,
+        "name": "Honda"
+    },
+    {
+        "id": 71,
+        "name": "Hongqi"
+    },
+    {
+        "id": 72,
+        "name": "Hozon"
+    },
+    {
+        "id": 73,
+        "name": "Hummer"
+    },
+    {
+        "id": 74,
+        "name": "Hyundai"
+    },
+    {
+        "id": 75,
+        "name": "IM Motors (Zhiji)"
+    },
+    {
+        "id": 76,
+        "name": "Infiniti"
+    },
+    {
+        "id": 77,
+        "name": "Innocenti"
+    },
+    {
+        "id": 78,
+        "name": "Iran Khodro"
+    },
+    {
+        "id": 79,
+        "name": "Isuzu"
+    },
+    {
+        "id": 80,
+        "name": "JAC"
+    },
+    {
+        "id": 81,
+        "name": "Jaecoo"
+    },
+    {
+        "id": 82,
+        "name": "Jaguar"
+    },
+    {
+        "id": 83,
+        "name": "Jeep"
+    },
+    {
+        "id": 84,
+        "name": "Jetour"
+    },
+    {
+        "id": 85,
+        "name": "Jetta"
+    },
+    {
+        "id": 86,
+        "name": "Jidu"
+    },
+    {
+        "id": 87,
+        "name": "Kaiyi"
+    },
+    {
+        "id": 88,
+        "name": "KGM"
+    },
+    {
+        "id": 89,
+        "name": "Kia"
+    },
+    {
+        "id": 90,
+        "name": "Knewstar"
+    },
+    {
+        "id": 91,
+        "name": "Lada (ВАЗ)"
+    },
+    {
+        "id": 92,
+        "name": "Lamborghini"
+    },
+    {
+        "id": 93,
+        "name": "Lancia"
+    },
+    {
+        "id": 94,
+        "name": "Land Rover"
+    },
+    {
+        "id": 95,
+        "name": "Landwind"
+    },
+    {
+        "id": 96,
+        "name": "Leapmotor"
+    },
+    {
+        "id": 97,
+        "name": "Lexus"
+    },
+    {
+        "id": 98,
+        "name": "Liebao Motor"
+    },
+    {
+        "id": 99,
+        "name": "Lifan"
+    },
+    {
+        "id": 100,
+        "name": "Lincoln"
+    },
+    {
+        "id": 101,
+        "name": "Livan"
+    },
+    {
+        "id": 102,
+        "name": "LiXiang"
+    },
+    {
+        "id": 103,
+        "name": "Lotus"
+    },
+    {
+        "id": 104,
+        "name": "Lucid"
+    },
+    {
+        "id": 105,
+        "name": "Luxgen"
+    },
+    {
+        "id": 106,
+        "name": "Lynk & Co"
+    },
+    {
+        "id": 107,
+        "name": "M-Hero"
+    },
+    {
+        "id": 108,
+        "name": "Maple"
+    },
+    {
+        "id": 109,
+        "name": "Maserati"
+    },
+    {
+        "id": 110,
+        "name": "Maxus"
+    },
+    {
+        "id": 111,
+        "name": "Maybach"
+    },
+    {
+        "id": 112,
+        "name": "Mazda"
+    },
+    {
+        "id": 113,
+        "name": "McLaren"
+    },
+    {
+        "id": 114,
+        "name": "Mercedes-Benz"
+    },
+    {
+        "id": 115,
+        "name": "Mercury"
+    },
+    {
+        "id": 116,
+        "name": "Metrocab"
+    },
+    {
+        "id": 117,
+        "name": "MG"
+    },
+    {
+        "id": 118,
+        "name": "Mini"
+    },
+    {
+        "id": 119,
+        "name": "Mitsubishi"
+    },
+    {
+        "id": 120,
+        "name": "Mitsuoka"
+    },
+    {
+        "id": 121,
+        "name": "Nio"
+    },
+    {
+        "id": 122,
+        "name": "Nissan"
+    },
+    {
+        "id": 123,
+        "name": "Oldsmobile"
+    },
+    {
+        "id": 124,
+        "name": "Omoda"
+    },
+    {
+        "id": 125,
+        "name": "Opel"
+    },
+    {
+        "id": 126,
+        "name": "Ora"
+    },
+    {
+        "id": 127,
+        "name": "Oshan"
+    },
+    {
+        "id": 128,
+        "name": "Oting"
+    },
+    {
+        "id": 129,
+        "name": "Packard"
+    },
+    {
+        "id": 130,
+        "name": "Pagani"
+    },
+    {
+        "id": 131,
+        "name": "Peugeot"
+    },
+    {
+        "id": 132,
+        "name": "Plymouth"
+    },
+    {
+        "id": 133,
+        "name": "Polar Stone (Jishi)"
+    },
+    {
+        "id": 134,
+        "name": "Polestar"
+    },
+    {
+        "id": 135,
+        "name": "Pontiac"
+    },
+    {
+        "id": 136,
+        "name": "Porsche"
+    },
+    {
+        "id": 137,
+        "name": "Puch"
+    },
+    {
+        "id": 138,
+        "name": "Ram"
+    },
+    {
+        "id": 139,
+        "name": "Ravon"
+    },
+    {
+        "id": 140,
+        "name": "Renault"
+    },
+    {
+        "id": 141,
+        "name": "Renault Samsung"
+    },
+    {
+        "id": 142,
+        "name": "Rising Auto"
+    },
+    {
+        "id": 143,
+        "name": "Rolls-Royce"
+    },
+    {
+        "id": 144,
+        "name": "Rover"
+    },
+    {
+        "id": 145,
+        "name": "Rox"
+    },
+    {
+        "id": 146,
+        "name": "Saab"
+    },
+    {
+        "id": 147,
+        "name": "Saturn"
+    },
+    {
+        "id": 148,
+        "name": "Scion"
+    },
+    {
+        "id": 149,
+        "name": "SEAT"
+    },
+    {
+        "id": 150,
+        "name": "Seres"
+    },
+    {
+        "id": 151,
+        "name": "Skoda"
+    },
+    {
+        "id": 152,
+        "name": "Skywell"
+    },
+    {
+        "id": 153,
+        "name": "Smart"
+    },
+    {
+        "id": 154,
+        "name": "Solaris"
+    },
+    {
+        "id": 155,
+        "name": "Sollers"
+    },
+    {
+        "id": 156,
+        "name": "Soueast"
+    },
+    {
+        "id": 157,
+        "name": "SsangYong"
+    },
+    {
+        "id": 158,
+        "name": "Steyr"
+    },
+    {
+        "id": 159,
+        "name": "Subaru"
+    },
+    {
+        "id": 160,
+        "name": "Suzuki"
+    },
+    {
+        "id": 161,
+        "name": "SWM"
+    },
+    {
+        "id": 162,
+        "name": "Tank"
+    },
+    {
+        "id": 163,
+        "name": "Tata"
+    },
+    {
+        "id": 164,
+        "name": "Tatra"
+    },
+    {
+        "id": 165,
+        "name": "Tesla"
+    },
+    {
+        "id": 166,
+        "name": "Tianma"
+    },
+    {
+        "id": 167,
+        "name": "Toyota"
+    },
+    {
+        "id": 168,
+        "name": "VGV"
+    },
+    {
+        "id": 169,
+        "name": "Volkswagen"
+    },
+    {
+        "id": 170,
+        "name": "Volvo"
+    },
+    {
+        "id": 171,
+        "name": "Vortex"
+    },
+    {
+        "id": 172,
+        "name": "Voyah"
+    },
+    {
+        "id": 173,
+        "name": "Wartburg"
+    },
+    {
+        "id": 174,
+        "name": "Wey"
+    },
+    {
+        "id": 175,
+        "name": "Willys"
+    },
+    {
+        "id": 176,
+        "name": "Wuling"
+    },
+    {
+        "id": 177,
+        "name": "Xcite"
+    },
+    {
+        "id": 178,
+        "name": "Xiaomi"
+    },
+    {
+        "id": 179,
+        "name": "Xpeng"
+    },
+    {
+        "id": 180,
+        "name": "Zeekr"
+    },
+    {
+        "id": 181,
+        "name": "Zotye"
+    },
+    {
+        "id": 182,
+        "name": "ZX"
+    },
+    {
+        "id": 183,
+        "name": "ГАЗ"
+    },
+    {
+        "id": 184,
+        "name": "ЗАЗ"
+    },
+    {
+        "id": 185,
+        "name": "ЗИЛ"
+    },
+    {
+        "id": 186,
+        "name": "ЗиС"
+    },
+    {
+        "id": 187,
+        "name": "Иж"
+    },
+    {
+        "id": 188,
+        "name": "Комбат"
+    },
+    {
+        "id": 189,
+        "name": "ЛуАЗ"
+    },
+    {
+        "id": 190,
+        "name": "Москвич"
+    },
+    {
+        "id": 191,
+        "name": "СМЗ"
+    },
+    {
+        "id": 192,
+        "name": "Спортивные авто и реплики"
+    },
+    {
+        "id": 193,
+        "name": "ТагАЗ"
+    },
+    {
+        "id": 194,
+        "name": "УАЗ"
+    }
+]

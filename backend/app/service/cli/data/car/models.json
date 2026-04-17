@@ -1,0 +1,10207 @@
+[
+    {
+        "car_brand_id": 1,
+        "id": 1,
+        "name": "500"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 2,
+        "name": "EL"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 3,
+        "name": "ILX"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 4,
+        "name": "MDX"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 5,
+        "name": "RDX"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 6,
+        "name": "RL"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 7,
+        "name": "RSX"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 8,
+        "name": "TLX"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 9,
+        "name": "TSX"
+    },
+    {
+        "car_brand_id": 2,
+        "id": 10,
+        "name": "ZDX"
+    },
+    {
+        "car_brand_id": 3,
+        "id": 11,
+        "name": "Trumpf Junior"
+    },
+    {
+        "car_brand_id": 4,
+        "id": 12,
+        "name": "M5"
+    },
+    {
+        "car_brand_id": 4,
+        "id": 13,
+        "name": "M7"
+    },
+    {
+        "car_brand_id": 4,
+        "id": 14,
+        "name": "M9"
+    },
+    {
+        "car_brand_id": 5,
+        "id": 15,
+        "name": "500"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 16,
+        "name": "147"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 17,
+        "name": "156"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 18,
+        "name": "159"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 19,
+        "name": "166"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 20,
+        "name": "Brera"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 21,
+        "name": "Giulia"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 22,
+        "name": "Giulietta"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 23,
+        "name": "GT"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 24,
+        "name": "GTV"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 25,
+        "name": "Spider"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 26,
+        "name": "Stelvio"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 27,
+        "name": "145"
+    },
+    {
+        "car_brand_id": 6,
+        "id": 28,
+        "name": "155"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 29,
+        "name": "B3"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 30,
+        "name": "B5"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 31,
+        "name": "B6"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 32,
+        "name": "B7"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 33,
+        "name": "B8"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 34,
+        "name": "D3"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 35,
+        "name": "D5"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 36,
+        "name": "XB7"
+    },
+    {
+        "car_brand_id": 7,
+        "id": 37,
+        "name": "XD3"
+    },
+    {
+        "car_brand_id": 8,
+        "id": 38,
+        "name": "Work"
+    },
+    {
+        "car_brand_id": 9,
+        "id": 39,
+        "name": "Alpha T"
+    },
+    {
+        "car_brand_id": 10,
+        "id": 40,
+        "name": "Rocsta"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 41,
+        "name": "DB11"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 42,
+        "name": "DB12"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 43,
+        "name": "DB9"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 44,
+        "name": "DBS"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 45,
+        "name": "DBX"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 46,
+        "name": "Rapide"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 47,
+        "name": "V12 Vantage"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 48,
+        "name": "V8 Vantage"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 49,
+        "name": "Valkyrie"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 50,
+        "name": "Vanquish"
+    },
+    {
+        "car_brand_id": 11,
+        "id": 51,
+        "name": "Virage"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 52,
+        "name": "80"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 53,
+        "name": "A3"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 54,
+        "name": "A4"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 55,
+        "name": "A5"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 56,
+        "name": "A6"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 57,
+        "name": "A7"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 58,
+        "name": "A8"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 59,
+        "name": "Q3"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 60,
+        "name": "Q5"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 61,
+        "name": "Q7"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 62,
+        "name": "Q8"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 63,
+        "name": "100"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 64,
+        "name": "200"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 65,
+        "name": "90"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 66,
+        "name": "A1"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 67,
+        "name": "A2"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 68,
+        "name": "A4 allroad"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 69,
+        "name": "A6 allroad"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 70,
+        "name": "Coupe"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 71,
+        "name": "e-tron"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 72,
+        "name": "e-tron GT"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 73,
+        "name": "e-tron S"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 74,
+        "name": "e-tron S Sportback"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 75,
+        "name": "e-tron Sportback"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 76,
+        "name": "Front"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 77,
+        "name": "Q2"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 78,
+        "name": "Q3 Sportback"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 79,
+        "name": "Q4 e-tron"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 80,
+        "name": "Q5 e-tron"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 81,
+        "name": "Q5 Sportback"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 82,
+        "name": "Q6"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 83,
+        "name": "Q8 Sportback e-tron"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 84,
+        "name": "R8"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 85,
+        "name": "RS 3"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 86,
+        "name": "RS 4"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 87,
+        "name": "RS 5"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 88,
+        "name": "RS 6"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 89,
+        "name": "RS 7"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 90,
+        "name": "RS Q3"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 91,
+        "name": "RS Q8"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 92,
+        "name": "S2"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 93,
+        "name": "S3"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 94,
+        "name": "S4"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 95,
+        "name": "S5"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 96,
+        "name": "S6"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 97,
+        "name": "S7"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 98,
+        "name": "S8"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 99,
+        "name": "SQ5"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 100,
+        "name": "SQ5 Sportback"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 101,
+        "name": "SQ7"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 102,
+        "name": "SQ8"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 103,
+        "name": "TT"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 104,
+        "name": "TT RS"
+    },
+    {
+        "car_brand_id": 12,
+        "id": 105,
+        "name": "TTS"
+    },
+    {
+        "car_brand_id": 13,
+        "id": 106,
+        "name": "Komendant"
+    },
+    {
+        "car_brand_id": 13,
+        "id": 107,
+        "name": "Senat"
+    },
+    {
+        "car_brand_id": 14,
+        "id": 108,
+        "name": "FX4"
+    },
+    {
+        "car_brand_id": 15,
+        "id": 109,
+        "name": "07"
+    },
+    {
+        "car_brand_id": 15,
+        "id": 110,
+        "name": "11"
+    },
+    {
+        "car_brand_id": 15,
+        "id": 111,
+        "name": "12"
+    },
+    {
+        "car_brand_id": 16,
+        "id": 112,
+        "name": "BJ40"
+    },
+    {
+        "car_brand_id": 16,
+        "id": 113,
+        "name": "U5 Plus"
+    },
+    {
+        "car_brand_id": 16,
+        "id": 114,
+        "name": "X35"
+    },
+    {
+        "car_brand_id": 16,
+        "id": 115,
+        "name": "X55"
+    },
+    {
+        "car_brand_id": 16,
+        "id": 116,
+        "name": "X7"
+    },
+    {
+        "car_brand_id": 16,
+        "id": 117,
+        "name": "X75"
+    },
+    {
+        "car_brand_id": 17,
+        "id": 118,
+        "name": "Qute"
+    },
+    {
+        "car_brand_id": 18,
+        "id": 119,
+        "name": "212"
+    },
+    {
+        "car_brand_id": 18,
+        "id": 120,
+        "name": "Ace M7"
+    },
+    {
+        "car_brand_id": 19,
+        "id": 121,
+        "name": "X50"
+    },
+    {
+        "car_brand_id": 19,
+        "id": 122,
+        "name": "X70"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 123,
+        "name": "Arnage"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 124,
+        "name": "Azure"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 125,
+        "name": "Bentayga"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 126,
+        "name": "Brooklands"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 127,
+        "name": "Continental Flying Spur"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 251,
+        "name": "Hunter Plus"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 128,
+        "name": "Continental GT"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 129,
+        "name": "Flying Spur"
+    },
+    {
+        "car_brand_id": 20,
+        "id": 130,
+        "name": "Mulsanne"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 131,
+        "name": "1 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 132,
+        "name": "3 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 133,
+        "name": "5 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 134,
+        "name": "7 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 135,
+        "name": "X1"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 136,
+        "name": "X2"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 137,
+        "name": "X3"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 138,
+        "name": "X4"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 139,
+        "name": "X5"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 140,
+        "name": "X6"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 141,
+        "name": "X7"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 142,
+        "name": "1M"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 143,
+        "name": "2 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 144,
+        "name": "2 серии Active Tourer"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 145,
+        "name": "2 серии Gran Tourer"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 146,
+        "name": "321"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 147,
+        "name": "340"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 148,
+        "name": "4 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 149,
+        "name": "502"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 150,
+        "name": "6 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 151,
+        "name": "600"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 152,
+        "name": "8 серии"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 153,
+        "name": "i3"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 154,
+        "name": "i4"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 155,
+        "name": "i5"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 156,
+        "name": "i7"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 157,
+        "name": "i8"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 158,
+        "name": "iX"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 159,
+        "name": "iX1"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 160,
+        "name": "iX3"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 161,
+        "name": "M2"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 162,
+        "name": "M3"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 163,
+        "name": "M4"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 164,
+        "name": "M5"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 165,
+        "name": "M6"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 166,
+        "name": "M8"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 167,
+        "name": "X3 M"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 168,
+        "name": "X4 M"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 169,
+        "name": "X5 M"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 170,
+        "name": "X6 M"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 171,
+        "name": "XM"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 172,
+        "name": "Z1"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 173,
+        "name": "Z3"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 174,
+        "name": "Z4"
+    },
+    {
+        "car_brand_id": 21,
+        "id": 175,
+        "name": "Z8"
+    },
+    {
+        "car_brand_id": 22,
+        "id": 176,
+        "name": "BX5"
+    },
+    {
+        "car_brand_id": 23,
+        "id": 177,
+        "name": "H530"
+    },
+    {
+        "car_brand_id": 23,
+        "id": 178,
+        "name": "M2 (BS4)"
+    },
+    {
+        "car_brand_id": 23,
+        "id": 179,
+        "name": "V3"
+    },
+    {
+        "car_brand_id": 23,
+        "id": 180,
+        "name": "V5"
+    },
+    {
+        "car_brand_id": 24,
+        "id": 181,
+        "name": "Chiron"
+    },
+    {
+        "car_brand_id": 24,
+        "id": 182,
+        "name": "W16 Mistral"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 183,
+        "name": "Century"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 184,
+        "name": "Encore"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 185,
+        "name": "Encore GX"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 186,
+        "name": "Envision"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 187,
+        "name": "LaCrosse"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 188,
+        "name": "LeSabre"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 189,
+        "name": "Regal"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 190,
+        "name": "Rendezvous"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 191,
+        "name": "Riviera"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 192,
+        "name": "Roadmaster"
+    },
+    {
+        "car_brand_id": 25,
+        "id": 193,
+        "name": "Skyhawk"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 194,
+        "name": "E2"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 195,
+        "name": "F3"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 196,
+        "name": "FangChengBao Leopard 5"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 197,
+        "name": "FangChengBao Leopard 8"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 198,
+        "name": "Flyer"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 199,
+        "name": "Han"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 200,
+        "name": "Qin"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 201,
+        "name": "Seagull"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 202,
+        "name": "Song Plus"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 203,
+        "name": "Tang"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 204,
+        "name": "Yangwang U8"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 205,
+        "name": "Seal"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 206,
+        "name": "Song L"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 207,
+        "name": "Song Max"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 208,
+        "name": "Song Pro"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 209,
+        "name": "Yuan"
+    },
+    {
+        "car_brand_id": 26,
+        "id": 210,
+        "name": "Yuan Plus"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 211,
+        "name": "ATS"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 212,
+        "name": "BLS"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 213,
+        "name": "CT6"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 214,
+        "name": "CTS"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 215,
+        "name": "DeVille"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 216,
+        "name": "Escalade"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 217,
+        "name": "Escalade-V"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 218,
+        "name": "SRX"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 219,
+        "name": "XT4"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 220,
+        "name": "XT5"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 221,
+        "name": "XT6"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 222,
+        "name": "CT5"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 223,
+        "name": "CTS-V"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 224,
+        "name": "DTS"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 225,
+        "name": "Eldorado"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 226,
+        "name": "Escalade iQ"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 227,
+        "name": "Fleetwood"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 228,
+        "name": "Lyriq"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 229,
+        "name": "Seville"
+    },
+    {
+        "car_brand_id": 27,
+        "id": 230,
+        "name": "STS"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 231,
+        "name": "Alsvin"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 232,
+        "name": "CS35 Plus"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 233,
+        "name": "CS55 Plus"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 234,
+        "name": "CS75 Plus"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 235,
+        "name": "CS95"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 236,
+        "name": "Eado Plus"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 237,
+        "name": "Lamore"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 238,
+        "name": "UNI-K"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 239,
+        "name": "UNI-S (CS55 Plus)"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 240,
+        "name": "UNI-T"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 241,
+        "name": "UNI-V"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 242,
+        "name": "CS35"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 243,
+        "name": "CS55"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 244,
+        "name": "CS75"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 245,
+        "name": "CS85"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 246,
+        "name": "CS95 Plus"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 247,
+        "name": "Deepal G318"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 248,
+        "name": "Deepal S07 (S7)"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 249,
+        "name": "Eado"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 250,
+        "name": "Hunter"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 252,
+        "name": "Raeton"
+    },
+    {
+        "car_brand_id": 28,
+        "id": 253,
+        "name": "X5 Plus"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 254,
+        "name": "Amulet (A15)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 255,
+        "name": "Arrizo 8"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 256,
+        "name": "Tiggo (T11)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 257,
+        "name": "Tiggo 4"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 258,
+        "name": "Tiggo 4 Pro"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 259,
+        "name": "Tiggo 7 Pro"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 260,
+        "name": "Tiggo 7 Pro Max"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 261,
+        "name": "Tiggo 8"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 262,
+        "name": "Tiggo 8 Pro"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 263,
+        "name": "Tiggo 8 Pro Max"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 264,
+        "name": "Tiggo 9"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 265,
+        "name": "Bonus (A13)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 266,
+        "name": "Bonus 3 (E3/A19)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 267,
+        "name": "CrossEastar (B14)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 268,
+        "name": "Explore 06"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 269,
+        "name": "Fora (A21)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 270,
+        "name": "IndiS (S18D)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 271,
+        "name": "Karry"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 272,
+        "name": "Kimo (A1)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 273,
+        "name": "M11 (A3)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 274,
+        "name": "Omoda 5"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 275,
+        "name": "QQ6 (S21)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 276,
+        "name": "Sweet (QQ)"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 277,
+        "name": "Tiggo 2"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 278,
+        "name": "Tiggo 3x"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 279,
+        "name": "Tiggo 5"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 280,
+        "name": "Tiggo 7"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 281,
+        "name": "Tiggo 7 Plus"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 282,
+        "name": "Tiggo 7 Pro Plug-in Hybrid"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 283,
+        "name": "Tiggo 8 Pro e+"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 284,
+        "name": "Tiggo 8 Pro Plug-in Hybrid"
+    },
+    {
+        "car_brand_id": 29,
+        "id": 285,
+        "name": "Very (A13)"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 286,
+        "name": "Aveo"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 287,
+        "name": "Camaro"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 288,
+        "name": "Captiva"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 289,
+        "name": "Cruze"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 290,
+        "name": "Epica"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 291,
+        "name": "Lacetti"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 292,
+        "name": "Lanos"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 293,
+        "name": "Niva"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 294,
+        "name": "Orlando"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 295,
+        "name": "Tahoe"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 296,
+        "name": "TrailBlazer"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 297,
+        "name": "Astro"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 298,
+        "name": "Avalanche"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 299,
+        "name": "Blazer"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 300,
+        "name": "Bolt"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 301,
+        "name": "C/K"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 302,
+        "name": "Caprice"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 303,
+        "name": "Chevelle"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 304,
+        "name": "Cobalt"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 305,
+        "name": "Corsica"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 306,
+        "name": "Corvette"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 307,
+        "name": "Equinox"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 308,
+        "name": "Evanda"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 309,
+        "name": "Express"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 310,
+        "name": "Groove"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 311,
+        "name": "HHR"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 312,
+        "name": "Impala"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 313,
+        "name": "Kalos"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 314,
+        "name": "Lumina"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 315,
+        "name": "Malibu"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 316,
+        "name": "Monza"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 317,
+        "name": "Nexia"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 318,
+        "name": "Onix"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 319,
+        "name": "Rezzo"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 320,
+        "name": "S-10 Pickup"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 321,
+        "name": "Silverado"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 322,
+        "name": "Spark"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 323,
+        "name": "Suburban"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 324,
+        "name": "Tacuma"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 325,
+        "name": "Tracker"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 326,
+        "name": "Traverse"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 327,
+        "name": "Trax"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 328,
+        "name": "Van"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 329,
+        "name": "Viva"
+    },
+    {
+        "car_brand_id": 30,
+        "id": 330,
+        "name": "Volt"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 331,
+        "name": "200"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 332,
+        "name": "300C"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 333,
+        "name": "300M"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 334,
+        "name": "Cirrus"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 335,
+        "name": "Concorde"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 336,
+        "name": "Crossfire"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 337,
+        "name": "Pacifica"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 338,
+        "name": "PT Cruiser"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 339,
+        "name": "Sebring"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 340,
+        "name": "Town & Country"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 341,
+        "name": "Voyager"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 342,
+        "name": "300"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 343,
+        "name": "Intrepid"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 344,
+        "name": "Neon"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 345,
+        "name": "New Yorker"
+    },
+    {
+        "car_brand_id": 31,
+        "id": 346,
+        "name": "Stratus"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 347,
+        "name": "Berlingo"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 348,
+        "name": "C-Crosser"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 349,
+        "name": "C3"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 350,
+        "name": "C3 Picasso"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 351,
+        "name": "C4"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 352,
+        "name": "C4 Picasso"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 353,
+        "name": "C5"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 354,
+        "name": "C5 Aircross"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 355,
+        "name": "C5 X"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 356,
+        "name": "DS4"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 357,
+        "name": "SpaceTourer"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 358,
+        "name": "BX"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 359,
+        "name": "C-Elysee"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 360,
+        "name": "C1"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 361,
+        "name": "C2"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 362,
+        "name": "C3 Aircross"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 363,
+        "name": "C4 Aircross"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 364,
+        "name": "C4 Cactus"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 365,
+        "name": "C4 SpaceTourer"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 366,
+        "name": "C6"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 367,
+        "name": "C8"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 368,
+        "name": "DS3"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 369,
+        "name": "DS5"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 370,
+        "name": "GS"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 371,
+        "name": "Jumpy"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 372,
+        "name": "Nemo"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 373,
+        "name": "Saxo"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 374,
+        "name": "XM"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 375,
+        "name": "Xsara"
+    },
+    {
+        "car_brand_id": 32,
+        "id": 376,
+        "name": "Xsara Picasso"
+    },
+    {
+        "car_brand_id": 33,
+        "id": 377,
+        "name": "Formentor"
+    },
+    {
+        "car_brand_id": 34,
+        "id": 378,
+        "name": "Duster"
+    },
+    {
+        "car_brand_id": 34,
+        "id": 379,
+        "name": "Logan"
+    },
+    {
+        "car_brand_id": 34,
+        "id": 380,
+        "name": "Sandero"
+    },
+    {
+        "car_brand_id": 34,
+        "id": 381,
+        "name": "Solenza"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 382,
+        "name": "Damas"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 383,
+        "name": "Espero"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 384,
+        "name": "Gentra"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 385,
+        "name": "Lacetti"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 386,
+        "name": "Lanos"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 387,
+        "name": "Leganza"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 388,
+        "name": "Magnus"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 389,
+        "name": "Matiz"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 390,
+        "name": "Nexia"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 391,
+        "name": "Nubira"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 392,
+        "name": "Winstorm"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 393,
+        "name": "Evanda"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 394,
+        "name": "Kalos"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 395,
+        "name": "Lacetti Premiere"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 396,
+        "name": "Prince"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 397,
+        "name": "Racer"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 398,
+        "name": "Rezzo"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 399,
+        "name": "Sens"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 400,
+        "name": "Tacuma"
+    },
+    {
+        "car_brand_id": 35,
+        "id": 401,
+        "name": "Tico"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 402,
+        "name": "Atrai"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 403,
+        "name": "Boon"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 404,
+        "name": "Copen"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 405,
+        "name": "Hijet"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 406,
+        "name": "Mira"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 407,
+        "name": "Mira e:S"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 408,
+        "name": "Move"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 409,
+        "name": "Rocky"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 410,
+        "name": "Tanto"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 411,
+        "name": "Terios"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 412,
+        "name": "Thor"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 413,
+        "name": "Be-go"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 414,
+        "name": "Cuore"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 415,
+        "name": "Esse"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 416,
+        "name": "Feroza"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 417,
+        "name": "Materia"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 418,
+        "name": "Mira Cocoa"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 419,
+        "name": "Move Canbus"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 420,
+        "name": "Move Conte"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 421,
+        "name": "Pyzar"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 422,
+        "name": "Sirion"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 423,
+        "name": "Storia"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 424,
+        "name": "Taft"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 425,
+        "name": "Wake"
+    },
+    {
+        "car_brand_id": 36,
+        "id": 426,
+        "name": "YRV"
+    },
+    {
+        "car_brand_id": 37,
+        "id": 427,
+        "name": "X300"
+    },
+    {
+        "car_brand_id": 37,
+        "id": 428,
+        "name": "X350"
+    },
+    {
+        "car_brand_id": 38,
+        "id": 429,
+        "name": "mi-DO"
+    },
+    {
+        "car_brand_id": 38,
+        "id": 430,
+        "name": "on-DO"
+    },
+    {
+        "car_brand_id": 39,
+        "id": 431,
+        "name": "D6"
+    },
+    {
+        "car_brand_id": 39,
+        "id": 432,
+        "name": "DI"
+    },
+    {
+        "car_brand_id": 40,
+        "id": 433,
+        "name": "D9"
+    },
+    {
+        "car_brand_id": 40,
+        "id": 434,
+        "name": "N7"
+    },
+    {
+        "car_brand_id": 40,
+        "id": 435,
+        "name": "N9"
+    },
+    {
+        "car_brand_id": 40,
+        "id": 436,
+        "name": "Z9"
+    },
+    {
+        "car_brand_id": 41,
+        "id": 437,
+        "name": "Aurora"
+    },
+    {
+        "car_brand_id": 41,
+        "id": 438,
+        "name": "Shuttle"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 439,
+        "name": "Caliber"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 440,
+        "name": "Caravan"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 441,
+        "name": "Challenger"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 442,
+        "name": "Charger"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 443,
+        "name": "Durango"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 444,
+        "name": "Intrepid"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 445,
+        "name": "Journey"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 446,
+        "name": "Neon"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 447,
+        "name": "Nitro"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 448,
+        "name": "RAM"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 449,
+        "name": "Stratus"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 450,
+        "name": "Avenger"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 451,
+        "name": "Dakota"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 452,
+        "name": "Dart"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 453,
+        "name": "Diplomat"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 454,
+        "name": "Magnum"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 455,
+        "name": "RAM Van"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 456,
+        "name": "Spirit"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 457,
+        "name": "Stealth"
+    },
+    {
+        "car_brand_id": 42,
+        "id": 458,
+        "name": "Viper"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 459,
+        "name": "580"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 460,
+        "name": "Aeolus E70"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 461,
+        "name": "AX7"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 462,
+        "name": "DF6"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 463,
+        "name": "DFSK 500"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 464,
+        "name": "DFSK ix5"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 465,
+        "name": "DFSK ix7"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 466,
+        "name": "H30 Cross"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 467,
+        "name": "Rich 7"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 468,
+        "name": "S30"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 469,
+        "name": "Shine Max"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 470,
+        "name": "AX4"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 471,
+        "name": "Fengon 560"
+    },
+    {
+        "car_brand_id": 43,
+        "id": 472,
+        "name": "Shine GS"
+    },
+    {
+        "car_brand_id": 44,
+        "id": 473,
+        "name": "Assol"
+    },
+    {
+        "car_brand_id": 44,
+        "id": 474,
+        "name": "Kondor"
+    },
+    {
+        "car_brand_id": 44,
+        "id": 475,
+        "name": "Orion M"
+    },
+    {
+        "car_brand_id": 45,
+        "id": 476,
+        "name": "4"
+    },
+    {
+        "car_brand_id": 45,
+        "id": 477,
+        "name": "5"
+    },
+    {
+        "car_brand_id": 46,
+        "id": 478,
+        "name": "H3"
+    },
+    {
+        "car_brand_id": 46,
+        "id": 479,
+        "name": "H5"
+    },
+    {
+        "car_brand_id": 47,
+        "id": 480,
+        "name": "Talon"
+    },
+    {
+        "car_brand_id": 48,
+        "id": 481,
+        "name": "i-JET"
+    },
+    {
+        "car_brand_id": 48,
+        "id": 482,
+        "name": "i-JOY"
+    },
+    {
+        "car_brand_id": 48,
+        "id": 483,
+        "name": "i-PRO"
+    },
+    {
+        "car_brand_id": 48,
+        "id": 484,
+        "name": "i-SKY"
+    },
+    {
+        "car_brand_id": 48,
+        "id": 485,
+        "name": "i-SPACE"
+    },
+    {
+        "car_brand_id": 48,
+        "id": 486,
+        "name": "i-VAN"
+    },
+    {
+        "car_brand_id": 49,
+        "id": 487,
+        "name": "LX"
+    },
+    {
+        "car_brand_id": 49,
+        "id": 488,
+        "name": "RX"
+    },
+    {
+        "car_brand_id": 49,
+        "id": 489,
+        "name": "TX"
+    },
+    {
+        "car_brand_id": 49,
+        "id": 490,
+        "name": "TXL"
+    },
+    {
+        "car_brand_id": 49,
+        "id": 491,
+        "name": "VX"
+    },
+    {
+        "car_brand_id": 50,
+        "id": 492,
+        "name": "FV"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 493,
+        "name": "Bestune B70"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 494,
+        "name": "Bestune M9"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 495,
+        "name": "Bestune T55"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 496,
+        "name": "Bestune T77"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 497,
+        "name": "Bestune T90"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 498,
+        "name": "Bestune T99"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 499,
+        "name": "Besturn B50"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 500,
+        "name": "Besturn X40"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 501,
+        "name": "Besturn X80"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 502,
+        "name": "Oley"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 503,
+        "name": "Vita"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 504,
+        "name": "Bestune NAT"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 505,
+        "name": "V2"
+    },
+    {
+        "car_brand_id": 51,
+        "id": 506,
+        "name": "V5"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 507,
+        "name": "12Cilindri"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 508,
+        "name": "296"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 509,
+        "name": "360"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 510,
+        "name": "488"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 511,
+        "name": "812"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 512,
+        "name": "California"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 513,
+        "name": "F8"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 514,
+        "name": "GTC4Lusso"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 515,
+        "name": "Purosangue"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 516,
+        "name": "Roma"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 517,
+        "name": "SF90"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 518,
+        "name": "348"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 519,
+        "name": "458"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 520,
+        "name": "575M"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 521,
+        "name": "599"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 522,
+        "name": "612"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 523,
+        "name": "Daytona SP3"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 524,
+        "name": "F355"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 525,
+        "name": "F430"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 526,
+        "name": "FF"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 527,
+        "name": "Portofino"
+    },
+    {
+        "car_brand_id": 52,
+        "id": 528,
+        "name": "Testarossa"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 529,
+        "name": "500"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 530,
+        "name": "Albea"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 531,
+        "name": "Brava"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 532,
+        "name": "Bravo"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 533,
+        "name": "Doblo"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 534,
+        "name": "Freemont"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 535,
+        "name": "Linea"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 536,
+        "name": "Palio"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 537,
+        "name": "Panda"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 538,
+        "name": "Punto"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 539,
+        "name": "Scudo"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 540,
+        "name": "124 Spider"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 541,
+        "name": "124 Sport Spider"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 542,
+        "name": "Coupe"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 543,
+        "name": "Croma"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 544,
+        "name": "Fiorino"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 545,
+        "name": "Fullback"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 546,
+        "name": "Idea"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 547,
+        "name": "Marea"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 548,
+        "name": "Stilo"
+    },
+    {
+        "car_brand_id": 53,
+        "id": 549,
+        "name": "Tipo"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 550,
+        "name": "C-MAX"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 551,
+        "name": "Escape"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 552,
+        "name": "Explorer"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 553,
+        "name": "F-150"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 554,
+        "name": "Fiesta"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 555,
+        "name": "Focus"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 556,
+        "name": "Fusion"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 557,
+        "name": "Kuga"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 558,
+        "name": "Mondeo"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 559,
+        "name": "Mustang"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 560,
+        "name": "S-MAX"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 561,
+        "name": "Bronco"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 562,
+        "name": "Bronco Sport"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 563,
+        "name": "Cougar"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 564,
+        "name": "Crown Victoria"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 565,
+        "name": "Econoline"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 566,
+        "name": "EcoSport"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 567,
+        "name": "Edge"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 568,
+        "name": "Equator"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 569,
+        "name": "Escort"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 570,
+        "name": "Escort (North America)"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 571,
+        "name": "Excursion"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 572,
+        "name": "Expedition"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 573,
+        "name": "Festiva"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 574,
+        "name": "Focus RS"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 575,
+        "name": "Focus ST"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 576,
+        "name": "Freestyle"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 577,
+        "name": "Fusion (North America)"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 578,
+        "name": "Galaxy"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 579,
+        "name": "Granada"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 580,
+        "name": "GT"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 581,
+        "name": "KA"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 582,
+        "name": "Maverick"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 583,
+        "name": "Model T"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 584,
+        "name": "Mondeo ST"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 585,
+        "name": "Mustang Mach-E"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 586,
+        "name": "Orion"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 587,
+        "name": "Probe"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 588,
+        "name": "Puma"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 589,
+        "name": "Ranger"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 590,
+        "name": "Ranger (North America)"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 591,
+        "name": "Scorpio"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 592,
+        "name": "Sierra"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 593,
+        "name": "Taunus"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 594,
+        "name": "Taurus"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 595,
+        "name": "Thunderbird"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 596,
+        "name": "Torino"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 597,
+        "name": "Tourneo Connect"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 598,
+        "name": "Tourneo Custom"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 599,
+        "name": "Transit Connect"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 600,
+        "name": "Transit Custom"
+    },
+    {
+        "car_brand_id": 54,
+        "id": 601,
+        "name": "Windstar"
+    },
+    {
+        "car_brand_id": 55,
+        "id": 602,
+        "name": "Friday"
+    },
+    {
+        "car_brand_id": 55,
+        "id": 603,
+        "name": "Yacht"
+    },
+    {
+        "car_brand_id": 56,
+        "id": 604,
+        "name": "Mars 7"
+    },
+    {
+        "car_brand_id": 56,
+        "id": 605,
+        "name": "Tunland G7"
+    },
+    {
+        "car_brand_id": 56,
+        "id": 606,
+        "name": "Tunland G9"
+    },
+    {
+        "car_brand_id": 57,
+        "id": 607,
+        "name": "GN8"
+    },
+    {
+        "car_brand_id": 57,
+        "id": 608,
+        "name": "GS3"
+    },
+    {
+        "car_brand_id": 57,
+        "id": 609,
+        "name": "GS5"
+    },
+    {
+        "car_brand_id": 57,
+        "id": 610,
+        "name": "GS8"
+    },
+    {
+        "car_brand_id": 57,
+        "id": 611,
+        "name": "M8"
+    },
+    {
+        "car_brand_id": 58,
+        "id": 612,
+        "name": "Hyptec SSR (Hyper SSR)"
+    },
+    {
+        "car_brand_id": 59,
+        "id": 613,
+        "name": "Empow"
+    },
+    {
+        "car_brand_id": 59,
+        "id": 614,
+        "name": "GM6"
+    },
+    {
+        "car_brand_id": 59,
+        "id": 615,
+        "name": "M6"
+    },
+    {
+        "car_brand_id": 59,
+        "id": 616,
+        "name": "M8"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 617,
+        "name": "Atlas"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 618,
+        "name": "Atlas Pro"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 619,
+        "name": "Cityray"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 620,
+        "name": "Coolray"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 621,
+        "name": "Emgrand"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 622,
+        "name": "Emgrand EC7"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 623,
+        "name": "Emgrand X7"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 624,
+        "name": "Monjaro"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 625,
+        "name": "Okavango"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 626,
+        "name": "Preface"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 627,
+        "name": "Tugella"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 628,
+        "name": "Binyue"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 629,
+        "name": "Binyue Cool"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 630,
+        "name": "Boyue"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 631,
+        "name": "Boyue Cool"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 632,
+        "name": "CK (Otaka)"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 633,
+        "name": "Emgrand 7"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 634,
+        "name": "Emgrand EC8"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 635,
+        "name": "Emgrand GT"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 636,
+        "name": "FC (Vision)"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 637,
+        "name": "Geometry E"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 638,
+        "name": "GS"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 639,
+        "name": "Icon"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 640,
+        "name": "Jiaji"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 641,
+        "name": "MK"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 642,
+        "name": "MK Cross"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 643,
+        "name": "MR"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 644,
+        "name": "Xingyue"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 645,
+        "name": "Xingyue L"
+    },
+    {
+        "car_brand_id": 60,
+        "id": 646,
+        "name": "Yuancheng (Farizon) FX"
+    },
+    {
+        "car_brand_id": 61,
+        "id": 647,
+        "name": "G70"
+    },
+    {
+        "car_brand_id": 61,
+        "id": 648,
+        "name": "G80"
+    },
+    {
+        "car_brand_id": 61,
+        "id": 649,
+        "name": "G90"
+    },
+    {
+        "car_brand_id": 61,
+        "id": 650,
+        "name": "GV70"
+    },
+    {
+        "car_brand_id": 61,
+        "id": 651,
+        "name": "GV80"
+    },
+    {
+        "car_brand_id": 61,
+        "id": 652,
+        "name": "GV80 Coupe"
+    },
+    {
+        "car_brand_id": 62,
+        "id": 653,
+        "name": "Metro"
+    },
+    {
+        "car_brand_id": 62,
+        "id": 654,
+        "name": "Prizm"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 655,
+        "name": "Acadia"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 656,
+        "name": "Hummer EV"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 657,
+        "name": "Jimmy"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 658,
+        "name": "Savana"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 659,
+        "name": "Sierra"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 660,
+        "name": "Suburban"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 661,
+        "name": "Terrain"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 662,
+        "name": "Vandura"
+    },
+    {
+        "car_brand_id": 63,
+        "id": 663,
+        "name": "Yukon"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 664,
+        "name": "Deer"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 665,
+        "name": "Hover"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 666,
+        "name": "Hover H3"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 667,
+        "name": "Hover H5"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 668,
+        "name": "Hover H6"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 669,
+        "name": "Poer"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 670,
+        "name": "Poer King Kong"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 671,
+        "name": "Safe"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 672,
+        "name": "Sailor"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 673,
+        "name": "Wingle"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 674,
+        "name": "Wingle 7"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 675,
+        "name": "Coolbear"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 676,
+        "name": "Hover M2"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 677,
+        "name": "Hover M4"
+    },
+    {
+        "car_brand_id": 64,
+        "id": 678,
+        "name": "Peri"
+    },
+    {
+        "car_brand_id": 65,
+        "id": 679,
+        "name": "Brio"
+    },
+    {
+        "car_brand_id": 65,
+        "id": 680,
+        "name": "Princip"
+    },
+    {
+        "car_brand_id": 66,
+        "id": 681,
+        "name": "3"
+    },
+    {
+        "car_brand_id": 66,
+        "id": 682,
+        "name": "7X"
+    },
+    {
+        "car_brand_id": 66,
+        "id": 683,
+        "name": "8S"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 684,
+        "name": "Dargo"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 685,
+        "name": "F7"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 686,
+        "name": "F7x"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 687,
+        "name": "H2"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 688,
+        "name": "H3"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 689,
+        "name": "H5"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 690,
+        "name": "H6"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 691,
+        "name": "H8"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 692,
+        "name": "H9"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 693,
+        "name": "Jolion"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 694,
+        "name": "M6"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 695,
+        "name": "H6 Coupe"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 696,
+        "name": "KuGou"
+    },
+    {
+        "car_brand_id": 67,
+        "id": 697,
+        "name": "Xiaolong Max"
+    },
+    {
+        "car_brand_id": 68,
+        "id": 698,
+        "name": "Boliger"
+    },
+    {
+        "car_brand_id": 68,
+        "id": 699,
+        "name": "Laville"
+    },
+    {
+        "car_brand_id": 69,
+        "id": 700,
+        "name": "X"
+    },
+    {
+        "car_brand_id": 69,
+        "id": 701,
+        "name": "Y"
+    },
+    {
+        "car_brand_id": 69,
+        "id": 702,
+        "name": "Z"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 703,
+        "name": "Accord"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 704,
+        "name": "Civic"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 705,
+        "name": "CR-V"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 706,
+        "name": "Fit"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 707,
+        "name": "Freed"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 708,
+        "name": "HR-V"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 709,
+        "name": "Jazz"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 710,
+        "name": "N-BOX"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 711,
+        "name": "Pilot"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 712,
+        "name": "Stepwgn"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 713,
+        "name": "Vezel"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 714,
+        "name": "Acty"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 715,
+        "name": "Airwave"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 716,
+        "name": "Ascot"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 717,
+        "name": "Avancier"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 718,
+        "name": "Breeze"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 719,
+        "name": "Capa"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 720,
+        "name": "Civic Ferio"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 721,
+        "name": "Civic Type R"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 722,
+        "name": "Clarity"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 723,
+        "name": "Concerto"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 724,
+        "name": "CR-X"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 725,
+        "name": "CR-Z"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 726,
+        "name": "Crider"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 727,
+        "name": "Crossroad"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 728,
+        "name": "Crosstour"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 729,
+        "name": "e"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 730,
+        "name": "e:NP1"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 731,
+        "name": "e:NS1"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 732,
+        "name": "Element"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 733,
+        "name": "Elysion"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 734,
+        "name": "Fit Aria"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 735,
+        "name": "Fit Shuttle"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 736,
+        "name": "FR-V"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 737,
+        "name": "Grace"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 738,
+        "name": "Insight"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 739,
+        "name": "Inspire"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 740,
+        "name": "Integra"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 741,
+        "name": "Jade"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 742,
+        "name": "Legend"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 743,
+        "name": "Life"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 744,
+        "name": "Logo"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 745,
+        "name": "Mobilio"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 746,
+        "name": "Mobilio Spike"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 747,
+        "name": "N-BOX Slash"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 748,
+        "name": "N-One"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 749,
+        "name": "N-VAN"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 750,
+        "name": "N-WGN"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 751,
+        "name": "Odyssey"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 752,
+        "name": "Odyssey (North America)"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 753,
+        "name": "Orthia"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 754,
+        "name": "Partner"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 755,
+        "name": "Prelude"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 756,
+        "name": "Rafaga"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 757,
+        "name": "Ridgeline"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 758,
+        "name": "S-MX"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 759,
+        "name": "S2000"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 760,
+        "name": "S660"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 761,
+        "name": "Shuttle"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 762,
+        "name": "Stream"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 763,
+        "name": "That'S"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 764,
+        "name": "Torneo"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 765,
+        "name": "UR-V"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 766,
+        "name": "Vamos"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 767,
+        "name": "Zest"
+    },
+    {
+        "car_brand_id": 70,
+        "id": 768,
+        "name": "ZR-V"
+    },
+    {
+        "car_brand_id": 71,
+        "id": 769,
+        "name": "E-HS9"
+    },
+    {
+        "car_brand_id": 71,
+        "id": 770,
+        "name": "H5"
+    },
+    {
+        "car_brand_id": 71,
+        "id": 771,
+        "name": "H9"
+    },
+    {
+        "car_brand_id": 71,
+        "id": 772,
+        "name": "HQ9"
+    },
+    {
+        "car_brand_id": 71,
+        "id": 773,
+        "name": "HS3"
+    },
+    {
+        "car_brand_id": 71,
+        "id": 774,
+        "name": "HS5"
+    },
+    {
+        "car_brand_id": 71,
+        "id": 775,
+        "name": "HS7"
+    },
+    {
+        "car_brand_id": 72,
+        "id": 776,
+        "name": "Neta GT"
+    },
+    {
+        "car_brand_id": 72,
+        "id": 777,
+        "name": "Neta S"
+    },
+    {
+        "car_brand_id": 73,
+        "id": 778,
+        "name": "H1"
+    },
+    {
+        "car_brand_id": 73,
+        "id": 779,
+        "name": "H2"
+    },
+    {
+        "car_brand_id": 73,
+        "id": 780,
+        "name": "H3"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 781,
+        "name": "Accent"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 782,
+        "name": "Creta"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 783,
+        "name": "Elantra"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 784,
+        "name": "Getz"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 785,
+        "name": "Grand Starex"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 786,
+        "name": "ix35"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 787,
+        "name": "Palisade"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 788,
+        "name": "Santa Fe"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 789,
+        "name": "Solaris"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 790,
+        "name": "Sonata"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 791,
+        "name": "Tucson"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 792,
+        "name": "Atos"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 793,
+        "name": "Avante"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 794,
+        "name": "Bayon"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 795,
+        "name": "Coupe"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 796,
+        "name": "Custin"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 797,
+        "name": "Custo"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 798,
+        "name": "Equus"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 799,
+        "name": "Galloper"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 800,
+        "name": "Genesis"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 801,
+        "name": "Genesis Coupe"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 802,
+        "name": "Grace"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 803,
+        "name": "Grandeur"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 804,
+        "name": "H-1"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 805,
+        "name": "H200"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 806,
+        "name": "i10"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 807,
+        "name": "i20"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 808,
+        "name": "i30"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 809,
+        "name": "i30 N"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 810,
+        "name": "i40"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 811,
+        "name": "IONIQ"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 812,
+        "name": "IONIQ 5"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 813,
+        "name": "ix55"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 814,
+        "name": "Kona"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 815,
+        "name": "Lafesta"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 816,
+        "name": "Lantra"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 817,
+        "name": "Lavita"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 818,
+        "name": "Matrix"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 819,
+        "name": "Maxcruz"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 820,
+        "name": "Mufasa"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 821,
+        "name": "Santa Cruz"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 822,
+        "name": "Santamo"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 823,
+        "name": "Starex"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 824,
+        "name": "Staria"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 825,
+        "name": "Terracan"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 826,
+        "name": "Tiburon"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 827,
+        "name": "Trajet"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 828,
+        "name": "Tuscani"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 829,
+        "name": "Veloster"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 830,
+        "name": "Venue"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 831,
+        "name": "Veracruz"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 832,
+        "name": "Verna"
+    },
+    {
+        "car_brand_id": 74,
+        "id": 833,
+        "name": "XG"
+    },
+    {
+        "car_brand_id": 75,
+        "id": 834,
+        "name": "LS7"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 835,
+        "name": "EX"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 836,
+        "name": "FX"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 837,
+        "name": "G"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 838,
+        "name": "JX"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 839,
+        "name": "M"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 840,
+        "name": "Q50"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 841,
+        "name": "QX50"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 842,
+        "name": "QX56"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 843,
+        "name": "QX60"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 844,
+        "name": "QX70"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 845,
+        "name": "QX80"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 846,
+        "name": "Q"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 847,
+        "name": "Q30"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 848,
+        "name": "Q60"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 849,
+        "name": "Q70"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 850,
+        "name": "QX30"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 851,
+        "name": "QX4"
+    },
+    {
+        "car_brand_id": 76,
+        "id": 852,
+        "name": "QX55"
+    },
+    {
+        "car_brand_id": 77,
+        "id": 853,
+        "name": "Mini"
+    },
+    {
+        "car_brand_id": 78,
+        "id": 854,
+        "name": "Samand"
+    },
+    {
+        "car_brand_id": 78,
+        "id": 855,
+        "name": "Tara"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 856,
+        "name": "Axiom"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 857,
+        "name": "Bighorn"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 858,
+        "name": "D-Max"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 859,
+        "name": "MU-X"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 860,
+        "name": "Rodeo"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 861,
+        "name": "Trooper"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 862,
+        "name": "VehiCross"
+    },
+    {
+        "car_brand_id": 79,
+        "id": 863,
+        "name": "Wizard"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 864,
+        "name": "J7"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 865,
+        "name": "JS3"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 866,
+        "name": "JS4"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 867,
+        "name": "JS6"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 868,
+        "name": "S1 (Rein)"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 869,
+        "name": "S3"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 870,
+        "name": "S7"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 871,
+        "name": "T6"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 872,
+        "name": "T8"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 873,
+        "name": "T8 Pro"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 874,
+        "name": "T9"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 875,
+        "name": "M1 (Refine)"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 876,
+        "name": "M5"
+    },
+    {
+        "car_brand_id": 80,
+        "id": 877,
+        "name": "S5 (Eagle)"
+    },
+    {
+        "car_brand_id": 81,
+        "id": 878,
+        "name": "J7"
+    },
+    {
+        "car_brand_id": 81,
+        "id": 879,
+        "name": "J8"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 880,
+        "name": "E-Pace"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 881,
+        "name": "F-Pace"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 882,
+        "name": "F-Type"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 883,
+        "name": "I-Pace"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 884,
+        "name": "S-Type"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 885,
+        "name": "X-Type"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 886,
+        "name": "XE"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 887,
+        "name": "XF"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 888,
+        "name": "XFR"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 889,
+        "name": "XJ"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 890,
+        "name": "XK"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 891,
+        "name": "E-type"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 892,
+        "name": "XJR"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 893,
+        "name": "XJS"
+    },
+    {
+        "car_brand_id": 82,
+        "id": 894,
+        "name": "XKR"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 895,
+        "name": "Cherokee"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 896,
+        "name": "Commander"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 897,
+        "name": "Compass"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 898,
+        "name": "Gladiator"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 899,
+        "name": "Grand Cherokee"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 900,
+        "name": "Liberty (North America)"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 901,
+        "name": "Liberty (Patriot)"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 902,
+        "name": "Renegade"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 903,
+        "name": "Wagoneer"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 904,
+        "name": "Wagoneer S"
+    },
+    {
+        "car_brand_id": 83,
+        "id": 905,
+        "name": "Wrangler"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 906,
+        "name": "Dashing"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 907,
+        "name": "T2"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 908,
+        "name": "Traveller"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 909,
+        "name": "X50"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 910,
+        "name": "X70"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 911,
+        "name": "X70 PLUS"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 912,
+        "name": "X90"
+    },
+    {
+        "car_brand_id": 84,
+        "id": 913,
+        "name": "X90 PLUS"
+    },
+    {
+        "car_brand_id": 85,
+        "id": 914,
+        "name": "VA3"
+    },
+    {
+        "car_brand_id": 85,
+        "id": 915,
+        "name": "VS5"
+    },
+    {
+        "car_brand_id": 85,
+        "id": 916,
+        "name": "VS7"
+    },
+    {
+        "car_brand_id": 86,
+        "id": 917,
+        "name": "01"
+    },
+    {
+        "car_brand_id": 87,
+        "id": 918,
+        "name": "E5"
+    },
+    {
+        "car_brand_id": 87,
+        "id": 919,
+        "name": "X3"
+    },
+    {
+        "car_brand_id": 87,
+        "id": 920,
+        "name": "X3 Pro"
+    },
+    {
+        "car_brand_id": 87,
+        "id": 921,
+        "name": "X7 Kunlun"
+    },
+    {
+        "car_brand_id": 88,
+        "id": 922,
+        "name": "Rexton"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 923,
+        "name": "Carnival"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 924,
+        "name": "Ceed"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 925,
+        "name": "Cerato"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 926,
+        "name": "K5"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 927,
+        "name": "Optima"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 928,
+        "name": "Rio"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 929,
+        "name": "Seltos"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 930,
+        "name": "Sorento"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 931,
+        "name": "Soul"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 932,
+        "name": "Spectra"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 933,
+        "name": "Sportage"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 934,
+        "name": "Avella"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 935,
+        "name": "Carens"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 936,
+        "name": "Ceed GT"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 937,
+        "name": "Clarus"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 938,
+        "name": "EV5"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 939,
+        "name": "Forte"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 940,
+        "name": "Joice"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 941,
+        "name": "K3"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 942,
+        "name": "K7"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 943,
+        "name": "K8"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 944,
+        "name": "K9"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 945,
+        "name": "K900"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 946,
+        "name": "KX1"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 947,
+        "name": "Magentis"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 948,
+        "name": "Mohave"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 949,
+        "name": "Morning"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 950,
+        "name": "Opirus"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 951,
+        "name": "Pegas"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 952,
+        "name": "Picanto"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 953,
+        "name": "Pregio"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 954,
+        "name": "Pride"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 955,
+        "name": "Proceed"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 956,
+        "name": "Quoris"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 957,
+        "name": "Sedona"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 958,
+        "name": "Sephia"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 959,
+        "name": "Shuma"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 960,
+        "name": "Soul EV"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 961,
+        "name": "Sportage (China)"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 962,
+        "name": "Stinger"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 963,
+        "name": "Stonic"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 964,
+        "name": "Telluride"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 965,
+        "name": "Venga"
+    },
+    {
+        "car_brand_id": 89,
+        "id": 966,
+        "name": "XCeed"
+    },
+    {
+        "car_brand_id": 90,
+        "id": 967,
+        "name": "001"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 968,
+        "name": "2107"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 969,
+        "name": "2114"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 970,
+        "name": "2115"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 971,
+        "name": "2121 (4x4)"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 972,
+        "name": "Granta"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 973,
+        "name": "Kalina"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 974,
+        "name": "Largus"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 975,
+        "name": "Niva"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 976,
+        "name": "Niva Legend"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 977,
+        "name": "Priora"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 978,
+        "name": "Vesta"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 979,
+        "name": "1111 Ока"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 980,
+        "name": "2101"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 981,
+        "name": "2102"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 982,
+        "name": "2103"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 983,
+        "name": "2104"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 984,
+        "name": "2105"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 985,
+        "name": "2106"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 986,
+        "name": "2108"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 987,
+        "name": "2109"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 988,
+        "name": "21099"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 989,
+        "name": "2110"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 990,
+        "name": "2111"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 991,
+        "name": "2112"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 992,
+        "name": "2113"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 993,
+        "name": "2120 Надежда"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 994,
+        "name": "2131 (4x4)"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 995,
+        "name": "2329"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 996,
+        "name": "Aura"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 997,
+        "name": "EL Lada"
+    },
+    {
+        "car_brand_id": 91,
+        "id": 998,
+        "name": "XRAY"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 999,
+        "name": "Aventador"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 1000,
+        "name": "Gallardo"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 1001,
+        "name": "Huracán"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 1002,
+        "name": "LM002"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 1003,
+        "name": "Murcielago"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 1004,
+        "name": "Revuelto"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 1005,
+        "name": "Temerario"
+    },
+    {
+        "car_brand_id": 92,
+        "id": 1006,
+        "name": "Urus"
+    },
+    {
+        "car_brand_id": 93,
+        "id": 1007,
+        "name": "Dedra"
+    },
+    {
+        "car_brand_id": 93,
+        "id": 1008,
+        "name": "Delta"
+    },
+    {
+        "car_brand_id": 93,
+        "id": 1009,
+        "name": "Kappa"
+    },
+    {
+        "car_brand_id": 93,
+        "id": 1010,
+        "name": "Lybra"
+    },
+    {
+        "car_brand_id": 93,
+        "id": 1011,
+        "name": "Prisma"
+    },
+    {
+        "car_brand_id": 93,
+        "id": 1012,
+        "name": "Ypsilon"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1013,
+        "name": "Defender"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1014,
+        "name": "Discovery"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1015,
+        "name": "Discovery Sport"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1016,
+        "name": "Freelander"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1017,
+        "name": "Range Rover"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1018,
+        "name": "Range Rover Evoque"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1019,
+        "name": "Range Rover Sport"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1020,
+        "name": "Range Rover Velar"
+    },
+    {
+        "car_brand_id": 94,
+        "id": 1021,
+        "name": "Series III"
+    },
+    {
+        "car_brand_id": 95,
+        "id": 1022,
+        "name": "X6"
+    },
+    {
+        "car_brand_id": 96,
+        "id": 1023,
+        "name": "C11"
+    },
+    {
+        "car_brand_id": 96,
+        "id": 1024,
+        "name": "T03"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1025,
+        "name": "CT"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1026,
+        "name": "ES"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1027,
+        "name": "GS"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1028,
+        "name": "GX"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1029,
+        "name": "IS"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1030,
+        "name": "LM"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1031,
+        "name": "LS"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1032,
+        "name": "LX"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1033,
+        "name": "NX"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1034,
+        "name": "RX"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1035,
+        "name": "UX"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1036,
+        "name": "RC"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1037,
+        "name": "RC F"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1038,
+        "name": "RZ"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1039,
+        "name": "SC"
+    },
+    {
+        "car_brand_id": 97,
+        "id": 1040,
+        "name": "TX"
+    },
+    {
+        "car_brand_id": 98,
+        "id": 1041,
+        "name": "Leopard"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1042,
+        "name": "Breez (520)"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1043,
+        "name": "Cebrium (720)"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1044,
+        "name": "Celliya (530)"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1045,
+        "name": "Murman (820)"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1046,
+        "name": "Myway"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1047,
+        "name": "Smily"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1048,
+        "name": "Solano"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1049,
+        "name": "X50"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1050,
+        "name": "X60"
+    },
+    {
+        "car_brand_id": 99,
+        "id": 1051,
+        "name": "X70"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1052,
+        "name": "Aviator"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1053,
+        "name": "Continental"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1054,
+        "name": "Corsair"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1055,
+        "name": "LS"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1056,
+        "name": "Mark VIII"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1057,
+        "name": "MKC"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1058,
+        "name": "MKX"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1059,
+        "name": "MKZ"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1060,
+        "name": "Nautilus"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1061,
+        "name": "Navigator"
+    },
+    {
+        "car_brand_id": 100,
+        "id": 1062,
+        "name": "Town Car"
+    },
+    {
+        "car_brand_id": 101,
+        "id": 1063,
+        "name": "S6 Pro"
+    },
+    {
+        "car_brand_id": 101,
+        "id": 1064,
+        "name": "X3 Pro"
+    },
+    {
+        "car_brand_id": 101,
+        "id": 1065,
+        "name": "X6 Pro"
+    },
+    {
+        "car_brand_id": 102,
+        "id": 1066,
+        "name": "L6"
+    },
+    {
+        "car_brand_id": 102,
+        "id": 1067,
+        "name": "L7"
+    },
+    {
+        "car_brand_id": 102,
+        "id": 1068,
+        "name": "L8"
+    },
+    {
+        "car_brand_id": 102,
+        "id": 1069,
+        "name": "L9"
+    },
+    {
+        "car_brand_id": 102,
+        "id": 1070,
+        "name": "Mega"
+    },
+    {
+        "car_brand_id": 102,
+        "id": 1071,
+        "name": "One"
+    },
+    {
+        "car_brand_id": 103,
+        "id": 1072,
+        "name": "Eletre"
+    },
+    {
+        "car_brand_id": 103,
+        "id": 1073,
+        "name": "Emeya"
+    },
+    {
+        "car_brand_id": 103,
+        "id": 1074,
+        "name": "Emira"
+    },
+    {
+        "car_brand_id": 104,
+        "id": 1075,
+        "name": "Air"
+    },
+    {
+        "car_brand_id": 105,
+        "id": 1076,
+        "name": "Luxgen7 SUV"
+    },
+    {
+        "car_brand_id": 106,
+        "id": 1077,
+        "name": "03"
+    },
+    {
+        "car_brand_id": 106,
+        "id": 1078,
+        "name": "05"
+    },
+    {
+        "car_brand_id": 106,
+        "id": 1079,
+        "name": "06"
+    },
+    {
+        "car_brand_id": 106,
+        "id": 1080,
+        "name": "08"
+    },
+    {
+        "car_brand_id": 106,
+        "id": 1081,
+        "name": "09"
+    },
+    {
+        "car_brand_id": 107,
+        "id": 1082,
+        "name": "I"
+    },
+    {
+        "car_brand_id": 108,
+        "id": 1083,
+        "name": "X3 Pro"
+    },
+    {
+        "car_brand_id": 109,
+        "id": 1084,
+        "name": "4200 GT"
+    },
+    {
+        "car_brand_id": 109,
+        "id": 1085,
+        "name": "Ghibli"
+    },
+    {
+        "car_brand_id": 109,
+        "id": 1086,
+        "name": "GranTurismo"
+    },
+    {
+        "car_brand_id": 109,
+        "id": 1087,
+        "name": "Grecale"
+    },
+    {
+        "car_brand_id": 109,
+        "id": 1088,
+        "name": "Levante"
+    },
+    {
+        "car_brand_id": 109,
+        "id": 1089,
+        "name": "MC20"
+    },
+    {
+        "car_brand_id": 109,
+        "id": 1090,
+        "name": "Quattroporte"
+    },
+    {
+        "car_brand_id": 110,
+        "id": 1091,
+        "name": "G20"
+    },
+    {
+        "car_brand_id": 110,
+        "id": 1092,
+        "name": "T90"
+    },
+    {
+        "car_brand_id": 111,
+        "id": 1093,
+        "name": "57"
+    },
+    {
+        "car_brand_id": 111,
+        "id": 1094,
+        "name": "62"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1095,
+        "name": "3"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1096,
+        "name": "323"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1097,
+        "name": "6"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1098,
+        "name": "626"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1099,
+        "name": "CX-30"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1100,
+        "name": "CX-5"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1101,
+        "name": "CX-50"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1102,
+        "name": "CX-60"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1103,
+        "name": "CX-7"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1104,
+        "name": "CX-9"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1105,
+        "name": "MPV"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1106,
+        "name": "121"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1107,
+        "name": "2"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1108,
+        "name": "3 MPS"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1109,
+        "name": "5"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1110,
+        "name": "6 MPS"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1111,
+        "name": "929"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1112,
+        "name": "Atenza"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1113,
+        "name": "Autozam AZ-3"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1114,
+        "name": "Axela"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1115,
+        "name": "B-series"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1116,
+        "name": "Biante"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1117,
+        "name": "Bongo"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1118,
+        "name": "Bongo Friendee"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1119,
+        "name": "BT-50"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1120,
+        "name": "Capella"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1121,
+        "name": "Cronos"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1122,
+        "name": "CX-3"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1123,
+        "name": "CX-4"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1124,
+        "name": "CX-8"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1125,
+        "name": "CX-90"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1126,
+        "name": "Demio"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1127,
+        "name": "Efini MS-8"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1128,
+        "name": "Efini MS-9"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1129,
+        "name": "EZ-6"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1130,
+        "name": "Familia"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1131,
+        "name": "Flair Crossover"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1132,
+        "name": "Flair Wagon"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1133,
+        "name": "Millenia"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1134,
+        "name": "MX-3"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1135,
+        "name": "MX-30"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1136,
+        "name": "MX-5"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1137,
+        "name": "MX-6"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1138,
+        "name": "Premacy"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1139,
+        "name": "Proceed Marvie"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1140,
+        "name": "Protege"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1141,
+        "name": "Roadster"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1142,
+        "name": "RX-7"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1143,
+        "name": "RX-8"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1144,
+        "name": "Tribute"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1145,
+        "name": "Verisa"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1146,
+        "name": "Xedos 6"
+    },
+    {
+        "car_brand_id": 112,
+        "id": 1147,
+        "name": "Xedos 9"
+    },
+    {
+        "car_brand_id": 113,
+        "id": 1148,
+        "name": "720S"
+    },
+    {
+        "car_brand_id": 113,
+        "id": 1149,
+        "name": "750S"
+    },
+    {
+        "car_brand_id": 113,
+        "id": 1150,
+        "name": "765LT"
+    },
+    {
+        "car_brand_id": 113,
+        "id": 1151,
+        "name": "Artura"
+    },
+    {
+        "car_brand_id": 113,
+        "id": 1152,
+        "name": "GT"
+    },
+    {
+        "car_brand_id": 113,
+        "id": 1153,
+        "name": "MP4-12C"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1154,
+        "name": "C-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1155,
+        "name": "E-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1156,
+        "name": "G-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1157,
+        "name": "G-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1158,
+        "name": "GL-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1159,
+        "name": "GLE"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1160,
+        "name": "GLE Coupe"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1161,
+        "name": "GLS"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1162,
+        "name": "M-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1163,
+        "name": "S-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1164,
+        "name": "V-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1165,
+        "name": "190 (W201)"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1166,
+        "name": "190 SL"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1167,
+        "name": "220 (W187)"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1168,
+        "name": "A-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1169,
+        "name": "A-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1170,
+        "name": "AMG GT"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1171,
+        "name": "AMG ONE"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1172,
+        "name": "B-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1173,
+        "name": "C-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1174,
+        "name": "Citan"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1175,
+        "name": "CL-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1176,
+        "name": "CL-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1177,
+        "name": "CLA"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1178,
+        "name": "CLA AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1179,
+        "name": "CLC-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1180,
+        "name": "CLE"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1181,
+        "name": "CLE AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1182,
+        "name": "CLK-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1183,
+        "name": "CLS"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1184,
+        "name": "CLS AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1185,
+        "name": "E-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1186,
+        "name": "EQC"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1187,
+        "name": "EQE"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1188,
+        "name": "EQE AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1189,
+        "name": "EQE SUV"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1190,
+        "name": "EQS"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1191,
+        "name": "EQS AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1192,
+        "name": "EQS SUV"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1193,
+        "name": "EQV"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1194,
+        "name": "G-Класс AMG 6x6"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1195,
+        "name": "GL-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1196,
+        "name": "GLA"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1197,
+        "name": "GLA AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1198,
+        "name": "GLB"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1199,
+        "name": "GLC"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1200,
+        "name": "GLC AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1201,
+        "name": "GLC Coupe"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1202,
+        "name": "GLC Coupe AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1203,
+        "name": "GLE AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1204,
+        "name": "GLE Coupe AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1205,
+        "name": "GLK-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1206,
+        "name": "GLS AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1207,
+        "name": "M-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1208,
+        "name": "Marco Polo"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1209,
+        "name": "Maybach EQS SUV"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1210,
+        "name": "Maybach G 650 Landaulet"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1211,
+        "name": "Maybach GLS"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1212,
+        "name": "Maybach S-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1213,
+        "name": "Maybach SL"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1214,
+        "name": "Metris"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1215,
+        "name": "R-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1216,
+        "name": "S-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1217,
+        "name": "SL-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1218,
+        "name": "SL-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1219,
+        "name": "SLK-Класс"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1220,
+        "name": "SLK-Класс AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1221,
+        "name": "SLR McLaren"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1222,
+        "name": "SLS AMG"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1223,
+        "name": "Vaneo"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1224,
+        "name": "Viano"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1225,
+        "name": "Vito"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1226,
+        "name": "W100"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1227,
+        "name": "W114"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1228,
+        "name": "W115"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1229,
+        "name": "W120"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1230,
+        "name": "W123"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1231,
+        "name": "W124"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1232,
+        "name": "W128"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1233,
+        "name": "W186"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1234,
+        "name": "W189"
+    },
+    {
+        "car_brand_id": 114,
+        "id": 1235,
+        "name": "X-Класс"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1236,
+        "name": "Cougar"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1237,
+        "name": "Grand Marquis"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1238,
+        "name": "Mariner"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1239,
+        "name": "Marquis"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1240,
+        "name": "Mountaineer"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1241,
+        "name": "Sable"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1242,
+        "name": "Tracer"
+    },
+    {
+        "car_brand_id": 115,
+        "id": 1243,
+        "name": "Villager"
+    },
+    {
+        "car_brand_id": 116,
+        "id": 1244,
+        "name": "Metrocab I"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1245,
+        "name": "350"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1246,
+        "name": "4 EV"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1247,
+        "name": "5"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1248,
+        "name": "550"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1249,
+        "name": "6"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1250,
+        "name": "7"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1251,
+        "name": "Cyberster"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1252,
+        "name": "HS"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1253,
+        "name": "MGA"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1254,
+        "name": "Midget"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1255,
+        "name": "RX5"
+    },
+    {
+        "car_brand_id": 117,
+        "id": 1256,
+        "name": "ZS"
+    },
+    {
+        "car_brand_id": 118,
+        "id": 1257,
+        "name": "Cabrio"
+    },
+    {
+        "car_brand_id": 118,
+        "id": 1258,
+        "name": "Clubman"
+    },
+    {
+        "car_brand_id": 118,
+        "id": 1259,
+        "name": "Countryman"
+    },
+    {
+        "car_brand_id": 118,
+        "id": 1260,
+        "name": "Coupe"
+    },
+    {
+        "car_brand_id": 118,
+        "id": 1261,
+        "name": "Hatch"
+    },
+    {
+        "car_brand_id": 118,
+        "id": 1262,
+        "name": "Paceman"
+    },
+    {
+        "car_brand_id": 118,
+        "id": 1263,
+        "name": "Roadster"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1264,
+        "name": "ASX"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1265,
+        "name": "Carisma"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1266,
+        "name": "Colt"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1267,
+        "name": "Eclipse Cross"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1268,
+        "name": "Galant"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1269,
+        "name": "L200"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1270,
+        "name": "Lancer"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1271,
+        "name": "Montero Sport"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1272,
+        "name": "Outlander"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1273,
+        "name": "Pajero"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1274,
+        "name": "Pajero Sport"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1275,
+        "name": "3000 GT"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1276,
+        "name": "Airtrek"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1277,
+        "name": "Aspire"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1278,
+        "name": "Challenger"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1279,
+        "name": "Chariot"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1280,
+        "name": "Delica"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1281,
+        "name": "Delica D:2"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1282,
+        "name": "Delica D:5"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1283,
+        "name": "Diamante"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1284,
+        "name": "Dingo"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1285,
+        "name": "Dion"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1286,
+        "name": "Eclipse"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1287,
+        "name": "eK Space"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1288,
+        "name": "eK Wagon"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1289,
+        "name": "Endeavor"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1290,
+        "name": "Grandis"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1291,
+        "name": "i"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1292,
+        "name": "i-MiEV"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1293,
+        "name": "L300"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1294,
+        "name": "L400"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1295,
+        "name": "Lancer Evolution"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1296,
+        "name": "Lancer Ralliart"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1297,
+        "name": "Legnum"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1298,
+        "name": "Libero"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1299,
+        "name": "Minica"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1300,
+        "name": "Minicab"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1301,
+        "name": "Mirage"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1302,
+        "name": "Montero"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1303,
+        "name": "Outlander Sport"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1304,
+        "name": "Pajero iO"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1305,
+        "name": "Pajero Mini"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1306,
+        "name": "Pajero Pinin"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1307,
+        "name": "RVR"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1308,
+        "name": "Space Gear"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1309,
+        "name": "Space Runner"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1310,
+        "name": "Space Star"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1311,
+        "name": "Space Wagon"
+    },
+    {
+        "car_brand_id": 119,
+        "id": 1312,
+        "name": "Xpander"
+    },
+    {
+        "car_brand_id": 120,
+        "id": 1313,
+        "name": "Galue"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1314,
+        "name": "EC6"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1315,
+        "name": "EC7"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1316,
+        "name": "ES6"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1317,
+        "name": "ES7"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1318,
+        "name": "ES8"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1319,
+        "name": "ET5"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1320,
+        "name": "ET7"
+    },
+    {
+        "car_brand_id": 121,
+        "id": 1321,
+        "name": "ET9"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1322,
+        "name": "Almera"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1323,
+        "name": "Almera Classic"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1324,
+        "name": "Juke"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1325,
+        "name": "Murano"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1326,
+        "name": "Note"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1327,
+        "name": "Pathfinder"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1328,
+        "name": "Primera"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1329,
+        "name": "Qashqai"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1330,
+        "name": "Teana"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1331,
+        "name": "Tiida"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1332,
+        "name": "X-Trail"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1333,
+        "name": "180SX"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1334,
+        "name": "200SX"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1335,
+        "name": "300ZX"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1336,
+        "name": "350Z"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1337,
+        "name": "370Z"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1338,
+        "name": "AD"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1339,
+        "name": "Almera Tino"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1340,
+        "name": "Altima"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1341,
+        "name": "Ariya"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1342,
+        "name": "Armada"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1343,
+        "name": "Avenir"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1344,
+        "name": "Bassara"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1345,
+        "name": "Bluebird"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1346,
+        "name": "Bluebird Sylphy"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1347,
+        "name": "Caravan"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1348,
+        "name": "Cedric"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1349,
+        "name": "Cefiro"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1350,
+        "name": "Cima"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1351,
+        "name": "Cube"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1352,
+        "name": "Datsun"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1353,
+        "name": "Dayz"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1354,
+        "name": "Dayz Roox"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1355,
+        "name": "Elgrand"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1356,
+        "name": "Expert"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1357,
+        "name": "Fairlady Z"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1358,
+        "name": "Fuga"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1359,
+        "name": "Gloria"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1360,
+        "name": "GT-R"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1361,
+        "name": "Juke Nismo"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1362,
+        "name": "Kicks"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1363,
+        "name": "Kix"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1364,
+        "name": "Lafesta"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1365,
+        "name": "Largo"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1366,
+        "name": "Laurel"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1367,
+        "name": "Leaf"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1368,
+        "name": "Liberty"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1369,
+        "name": "Lucino"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1370,
+        "name": "March"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1371,
+        "name": "Maxima"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1372,
+        "name": "Micra"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1373,
+        "name": "Mistral"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1374,
+        "name": "Navara (Frontier)"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1375,
+        "name": "NP300"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1376,
+        "name": "NV100 Clipper"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1377,
+        "name": "NV200"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1378,
+        "name": "NV350 Caravan"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1379,
+        "name": "Otti"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1380,
+        "name": "Patrol"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1381,
+        "name": "Pixo"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1382,
+        "name": "Prairie"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1383,
+        "name": "Presage"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1384,
+        "name": "Pulsar"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1385,
+        "name": "Qashqai+2"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1386,
+        "name": "Quest"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1387,
+        "name": "R'nessa"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1388,
+        "name": "Rasheen"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1389,
+        "name": "Rogue"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1390,
+        "name": "Rogue Sport"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1391,
+        "name": "Roox"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1392,
+        "name": "Safari"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1393,
+        "name": "Sentra"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1394,
+        "name": "Serena"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1395,
+        "name": "Silvia"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1396,
+        "name": "Skyline"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1397,
+        "name": "Sunny"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1398,
+        "name": "Sylphy"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1399,
+        "name": "Terrano"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1400,
+        "name": "Terrano Regulus"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1401,
+        "name": "Tino"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1402,
+        "name": "Titan"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1403,
+        "name": "Urvan"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1404,
+        "name": "Vanette"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1405,
+        "name": "Wingroad"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1406,
+        "name": "X-Terra"
+    },
+    {
+        "car_brand_id": 122,
+        "id": 1407,
+        "name": "Xterra"
+    },
+    {
+        "car_brand_id": 123,
+        "id": 1408,
+        "name": "Alero"
+    },
+    {
+        "car_brand_id": 123,
+        "id": 1409,
+        "name": "Aurora"
+    },
+    {
+        "car_brand_id": 124,
+        "id": 1410,
+        "name": "C5"
+    },
+    {
+        "car_brand_id": 124,
+        "id": 1411,
+        "name": "S5"
+    },
+    {
+        "car_brand_id": 124,
+        "id": 1412,
+        "name": "S5 GT"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1413,
+        "name": "Antara"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1414,
+        "name": "Astra"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1415,
+        "name": "Combo"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1416,
+        "name": "Corsa"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1417,
+        "name": "Frontera"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1418,
+        "name": "Insignia"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1419,
+        "name": "Meriva"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1420,
+        "name": "Mokka"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1421,
+        "name": "Omega"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1422,
+        "name": "Vectra"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1423,
+        "name": "Zafira"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1424,
+        "name": "Admiral"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1425,
+        "name": "Agila"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1426,
+        "name": "Ampera"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1427,
+        "name": "Astra OPC"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1428,
+        "name": "Commodore"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1429,
+        "name": "Corsa OPC"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1430,
+        "name": "Crossland X"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1431,
+        "name": "Grandland"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1432,
+        "name": "Insignia OPC"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1433,
+        "name": "Kadett"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1434,
+        "name": "Kapitan"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1435,
+        "name": "Monterey"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1436,
+        "name": "Olympia"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1437,
+        "name": "P4"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1438,
+        "name": "Rekord"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1439,
+        "name": "Senator"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1440,
+        "name": "Signum"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1441,
+        "name": "Sintra"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1442,
+        "name": "Super Six"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1443,
+        "name": "Tigra"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1444,
+        "name": "Vita"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1445,
+        "name": "Vivaro"
+    },
+    {
+        "car_brand_id": 125,
+        "id": 1446,
+        "name": "Zafira Life"
+    },
+    {
+        "car_brand_id": 126,
+        "id": 1447,
+        "name": "03"
+    },
+    {
+        "car_brand_id": 126,
+        "id": 1448,
+        "name": "Good Cat"
+    },
+    {
+        "car_brand_id": 127,
+        "id": 1449,
+        "name": "X5"
+    },
+    {
+        "car_brand_id": 127,
+        "id": 1450,
+        "name": "X7"
+    },
+    {
+        "car_brand_id": 127,
+        "id": 1451,
+        "name": "X7 Plus"
+    },
+    {
+        "car_brand_id": 128,
+        "id": 1452,
+        "name": "Paladin"
+    },
+    {
+        "car_brand_id": 129,
+        "id": 1453,
+        "name": "Super Eight"
+    },
+    {
+        "car_brand_id": 130,
+        "id": 1454,
+        "name": "Huayra"
+    },
+    {
+        "car_brand_id": 130,
+        "id": 1455,
+        "name": "Utopia"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1456,
+        "name": "107"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1457,
+        "name": "206"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1458,
+        "name": "207"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1459,
+        "name": "3008"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1460,
+        "name": "307"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1461,
+        "name": "308"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1462,
+        "name": "4008"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1463,
+        "name": "408"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1464,
+        "name": "5008"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1465,
+        "name": "Partner"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1466,
+        "name": "Traveller"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1467,
+        "name": "1007"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1468,
+        "name": "106"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1469,
+        "name": "2008"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1470,
+        "name": "208"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1471,
+        "name": "208 GTi"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1472,
+        "name": "301"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1473,
+        "name": "306"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1474,
+        "name": "308 GTi"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1475,
+        "name": "4007"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1476,
+        "name": "405"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1477,
+        "name": "406"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1478,
+        "name": "407"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1479,
+        "name": "508"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1480,
+        "name": "605"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1481,
+        "name": "607"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1482,
+        "name": "806"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1483,
+        "name": "807"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1484,
+        "name": "Expert"
+    },
+    {
+        "car_brand_id": 131,
+        "id": 1485,
+        "name": "RCZ"
+    },
+    {
+        "car_brand_id": 132,
+        "id": 1486,
+        "name": "Acclaim"
+    },
+    {
+        "car_brand_id": 132,
+        "id": 1487,
+        "name": "Breeze"
+    },
+    {
+        "car_brand_id": 132,
+        "id": 1488,
+        "name": "Fury"
+    },
+    {
+        "car_brand_id": 132,
+        "id": 1489,
+        "name": "Laser"
+    },
+    {
+        "car_brand_id": 132,
+        "id": 1490,
+        "name": "Neon"
+    },
+    {
+        "car_brand_id": 132,
+        "id": 1491,
+        "name": "Prowler"
+    },
+    {
+        "car_brand_id": 132,
+        "id": 1492,
+        "name": "Voyager"
+    },
+    {
+        "car_brand_id": 133,
+        "id": 1493,
+        "name": "01"
+    },
+    {
+        "car_brand_id": 134,
+        "id": 1494,
+        "name": "2"
+    },
+    {
+        "car_brand_id": 135,
+        "id": 1495,
+        "name": "Firebird"
+    },
+    {
+        "car_brand_id": 135,
+        "id": 1496,
+        "name": "Grand AM"
+    },
+    {
+        "car_brand_id": 135,
+        "id": 1497,
+        "name": "GTO"
+    },
+    {
+        "car_brand_id": 135,
+        "id": 1498,
+        "name": "Sunfire"
+    },
+    {
+        "car_brand_id": 135,
+        "id": 1499,
+        "name": "Trans Sport"
+    },
+    {
+        "car_brand_id": 135,
+        "id": 1500,
+        "name": "Vibe"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1501,
+        "name": "356"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1502,
+        "name": "911"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1503,
+        "name": "911 GT3"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1504,
+        "name": "924"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1505,
+        "name": "Boxster"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1506,
+        "name": "Cayenne"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1507,
+        "name": "Cayman"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1508,
+        "name": "Cayman GT4"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1509,
+        "name": "Macan"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1510,
+        "name": "Panamera"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1511,
+        "name": "Taycan"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1512,
+        "name": "718 Spyder"
+    },
+    {
+        "car_brand_id": 136,
+        "id": 1513,
+        "name": "944"
+    },
+    {
+        "car_brand_id": 137,
+        "id": 1514,
+        "name": "Pinzgauer"
+    },
+    {
+        "car_brand_id": 138,
+        "id": 1515,
+        "name": "1500"
+    },
+    {
+        "car_brand_id": 138,
+        "id": 1516,
+        "name": "ProMaster City"
+    },
+    {
+        "car_brand_id": 139,
+        "id": 1517,
+        "name": "Gentra"
+    },
+    {
+        "car_brand_id": 139,
+        "id": 1518,
+        "name": "Nexia R3"
+    },
+    {
+        "car_brand_id": 139,
+        "id": 1519,
+        "name": "R2"
+    },
+    {
+        "car_brand_id": 139,
+        "id": 1520,
+        "name": "R4"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1521,
+        "name": "Arkana"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1522,
+        "name": "Duster"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1523,
+        "name": "Fluence"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1524,
+        "name": "Kangoo"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1525,
+        "name": "Kaptur"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1526,
+        "name": "Laguna"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1527,
+        "name": "Logan"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1528,
+        "name": "Megane"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1529,
+        "name": "Sandero"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1530,
+        "name": "Scenic"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1531,
+        "name": "Symbol"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1532,
+        "name": "19"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1533,
+        "name": "4"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1534,
+        "name": "Avantime"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1535,
+        "name": "Captur"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1536,
+        "name": "Clio"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1537,
+        "name": "Clio RS"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1538,
+        "name": "Dokker"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1539,
+        "name": "Espace"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1540,
+        "name": "Express"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1541,
+        "name": "Kadjar"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1542,
+        "name": "Koleos"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1543,
+        "name": "Latitude"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1544,
+        "name": "Megane RS"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1545,
+        "name": "Modus"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1546,
+        "name": "Safrane"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1547,
+        "name": "Talisman"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1548,
+        "name": "Trafic"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1549,
+        "name": "Twingo"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1550,
+        "name": "Vel Satis"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1551,
+        "name": "Wind"
+    },
+    {
+        "car_brand_id": 140,
+        "id": 1552,
+        "name": "ZOE"
+    },
+    {
+        "car_brand_id": 141,
+        "id": 1553,
+        "name": "QM3"
+    },
+    {
+        "car_brand_id": 141,
+        "id": 1554,
+        "name": "QM6"
+    },
+    {
+        "car_brand_id": 141,
+        "id": 1555,
+        "name": "XM3"
+    },
+    {
+        "car_brand_id": 142,
+        "id": 1556,
+        "name": "F7"
+    },
+    {
+        "car_brand_id": 142,
+        "id": 1557,
+        "name": "R7"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1558,
+        "name": "Corniche"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1559,
+        "name": "Cullinan"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1560,
+        "name": "Dawn"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1561,
+        "name": "Ghost"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1562,
+        "name": "Phantom"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1563,
+        "name": "Silver Cloud"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1564,
+        "name": "Silver Spur"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1565,
+        "name": "Silver Wraith"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1566,
+        "name": "Spectre"
+    },
+    {
+        "car_brand_id": 143,
+        "id": 1567,
+        "name": "Wraith"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1568,
+        "name": "200"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1569,
+        "name": "25"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1570,
+        "name": "400"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1571,
+        "name": "45"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1572,
+        "name": "600"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1573,
+        "name": "75"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1574,
+        "name": "800"
+    },
+    {
+        "car_brand_id": 144,
+        "id": 1575,
+        "name": "Streetwise"
+    },
+    {
+        "car_brand_id": 145,
+        "id": 1576,
+        "name": "01"
+    },
+    {
+        "car_brand_id": 146,
+        "id": 1577,
+        "name": "9-2X"
+    },
+    {
+        "car_brand_id": 146,
+        "id": 1578,
+        "name": "9-3"
+    },
+    {
+        "car_brand_id": 146,
+        "id": 1579,
+        "name": "9-4X"
+    },
+    {
+        "car_brand_id": 146,
+        "id": 1580,
+        "name": "9-5"
+    },
+    {
+        "car_brand_id": 146,
+        "id": 1581,
+        "name": "900"
+    },
+    {
+        "car_brand_id": 146,
+        "id": 1582,
+        "name": "9000"
+    },
+    {
+        "car_brand_id": 146,
+        "id": 1583,
+        "name": "99"
+    },
+    {
+        "car_brand_id": 147,
+        "id": 1584,
+        "name": "LS"
+    },
+    {
+        "car_brand_id": 147,
+        "id": 1585,
+        "name": "Sky"
+    },
+    {
+        "car_brand_id": 147,
+        "id": 1586,
+        "name": "VUE"
+    },
+    {
+        "car_brand_id": 148,
+        "id": 1587,
+        "name": "tC"
+    },
+    {
+        "car_brand_id": 148,
+        "id": 1588,
+        "name": "xB"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1589,
+        "name": "Alhambra"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1590,
+        "name": "Altea"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1591,
+        "name": "Arosa"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1592,
+        "name": "Ateca"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1593,
+        "name": "Cordoba"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1594,
+        "name": "Ibiza"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1595,
+        "name": "Leon"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1596,
+        "name": "Leon Cupra"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1597,
+        "name": "Mii"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1598,
+        "name": "Tarraco"
+    },
+    {
+        "car_brand_id": 149,
+        "id": 1599,
+        "name": "Toledo"
+    },
+    {
+        "car_brand_id": 150,
+        "id": 1600,
+        "name": "M5"
+    },
+    {
+        "car_brand_id": 150,
+        "id": 1601,
+        "name": "M7"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1602,
+        "name": "Fabia"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1603,
+        "name": "Kamiq"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1604,
+        "name": "Karoq"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1605,
+        "name": "Kodiaq"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1606,
+        "name": "Kodiaq GT"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1607,
+        "name": "Octavia"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1608,
+        "name": "Octavia RS"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1609,
+        "name": "Rapid"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1610,
+        "name": "Roomster"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1611,
+        "name": "Superb"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1612,
+        "name": "Yeti"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1613,
+        "name": "100 Series"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1614,
+        "name": "Citigo"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1615,
+        "name": "Fabia RS"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1616,
+        "name": "Favorit"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1617,
+        "name": "Felicia"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1618,
+        "name": "Forman"
+    },
+    {
+        "car_brand_id": 151,
+        "id": 1619,
+        "name": "Kodiaq RS"
+    },
+    {
+        "car_brand_id": 152,
+        "id": 1620,
+        "name": "ET5"
+    },
+    {
+        "car_brand_id": 152,
+        "id": 1621,
+        "name": "HT-i"
+    },
+    {
+        "car_brand_id": 153,
+        "id": 1622,
+        "name": "#3"
+    },
+    {
+        "car_brand_id": 153,
+        "id": 1623,
+        "name": "Forfour"
+    },
+    {
+        "car_brand_id": 153,
+        "id": 1624,
+        "name": "Fortwo"
+    },
+    {
+        "car_brand_id": 153,
+        "id": 1625,
+        "name": "Roadster"
+    },
+    {
+        "car_brand_id": 154,
+        "id": 1626,
+        "name": "HC"
+    },
+    {
+        "car_brand_id": 154,
+        "id": 1627,
+        "name": "HS"
+    },
+    {
+        "car_brand_id": 154,
+        "id": 1628,
+        "name": "KRS"
+    },
+    {
+        "car_brand_id": 154,
+        "id": 1629,
+        "name": "KRX"
+    },
+    {
+        "car_brand_id": 155,
+        "id": 1630,
+        "name": "ST6"
+    },
+    {
+        "car_brand_id": 156,
+        "id": 1631,
+        "name": "DX8S"
+    },
+    {
+        "car_brand_id": 156,
+        "id": 1632,
+        "name": "S07"
+    },
+    {
+        "car_brand_id": 156,
+        "id": 1633,
+        "name": "S09"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1634,
+        "name": "Actyon"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1635,
+        "name": "Actyon Sports"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1636,
+        "name": "Korando"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1637,
+        "name": "Korando Turismo"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1638,
+        "name": "Kyron"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1639,
+        "name": "Musso"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1640,
+        "name": "Rexton"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1641,
+        "name": "Rexton Sports"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1642,
+        "name": "Rodius"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1643,
+        "name": "Stavic"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1644,
+        "name": "Tivoli"
+    },
+    {
+        "car_brand_id": 157,
+        "id": 1645,
+        "name": "Torres"
+    },
+    {
+        "car_brand_id": 158,
+        "id": 1646,
+        "name": "1500"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1647,
+        "name": "Forester"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1648,
+        "name": "Impreza"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1649,
+        "name": "Impreza WRX"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1650,
+        "name": "Impreza WRX STi"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1651,
+        "name": "Legacy"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1652,
+        "name": "Levorg"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1653,
+        "name": "Outback"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1654,
+        "name": "R2"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1655,
+        "name": "Tribeca"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1656,
+        "name": "WRX"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1657,
+        "name": "XV"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1658,
+        "name": "Ascent"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1659,
+        "name": "BRZ"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1660,
+        "name": "Crosstrek"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1661,
+        "name": "Dias Wagon"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1662,
+        "name": "Justy"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1663,
+        "name": "Pleo"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1664,
+        "name": "Sambar"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1665,
+        "name": "Stella"
+    },
+    {
+        "car_brand_id": 159,
+        "id": 1666,
+        "name": "SVX"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1667,
+        "name": "Baleno"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1668,
+        "name": "Grand Vitara"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1669,
+        "name": "Ignis"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1670,
+        "name": "Jimny"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1671,
+        "name": "Liana"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1672,
+        "name": "Solio"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1673,
+        "name": "Splash"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1674,
+        "name": "Swift"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1675,
+        "name": "SX4"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1676,
+        "name": "Vitara"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1677,
+        "name": "Wagon R"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1678,
+        "name": "Aerio"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1679,
+        "name": "Alto"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1680,
+        "name": "Ciaz"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1681,
+        "name": "Cultus"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1682,
+        "name": "Ertiga"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1683,
+        "name": "Escudo"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1684,
+        "name": "Esteem"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1685,
+        "name": "Every"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1686,
+        "name": "Hustler"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1687,
+        "name": "Kizashi"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1688,
+        "name": "Landy"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1689,
+        "name": "Spacia"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1690,
+        "name": "Wagon R+"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1691,
+        "name": "X-90"
+    },
+    {
+        "car_brand_id": 160,
+        "id": 1692,
+        "name": "Xbee"
+    },
+    {
+        "car_brand_id": 161,
+        "id": 1693,
+        "name": "G01"
+    },
+    {
+        "car_brand_id": 161,
+        "id": 1694,
+        "name": "G01F"
+    },
+    {
+        "car_brand_id": 161,
+        "id": 1695,
+        "name": "G05 Pro"
+    },
+    {
+        "car_brand_id": 162,
+        "id": 1696,
+        "name": "300"
+    },
+    {
+        "car_brand_id": 162,
+        "id": 1697,
+        "name": "400"
+    },
+    {
+        "car_brand_id": 162,
+        "id": 1698,
+        "name": "500"
+    },
+    {
+        "car_brand_id": 162,
+        "id": 1699,
+        "name": "700"
+    },
+    {
+        "car_brand_id": 163,
+        "id": 1700,
+        "name": "Indica"
+    },
+    {
+        "car_brand_id": 163,
+        "id": 1701,
+        "name": "Indigo"
+    },
+    {
+        "car_brand_id": 164,
+        "id": 1702,
+        "name": "T603"
+    },
+    {
+        "car_brand_id": 165,
+        "id": 1703,
+        "name": "Cybertruck"
+    },
+    {
+        "car_brand_id": 165,
+        "id": 1704,
+        "name": "Model 3"
+    },
+    {
+        "car_brand_id": 165,
+        "id": 1705,
+        "name": "Model S"
+    },
+    {
+        "car_brand_id": 165,
+        "id": 1706,
+        "name": "Model X"
+    },
+    {
+        "car_brand_id": 165,
+        "id": 1707,
+        "name": "Model Y"
+    },
+    {
+        "car_brand_id": 166,
+        "id": 1708,
+        "name": "Century"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1709,
+        "name": "Alphard"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1710,
+        "name": "Avensis"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1711,
+        "name": "Camry"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1712,
+        "name": "Corolla"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1713,
+        "name": "Highlander"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1714,
+        "name": "Hilux"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1715,
+        "name": "Land Cruiser"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1716,
+        "name": "Land Cruiser Prado"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1717,
+        "name": "Mark II"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1718,
+        "name": "Prius"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1719,
+        "name": "RAV4"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1720,
+        "name": "4Runner"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1721,
+        "name": "Allex"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1722,
+        "name": "Allion"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1723,
+        "name": "Altezza"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1724,
+        "name": "Aqua"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1725,
+        "name": "Aristo"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1726,
+        "name": "Auris"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1727,
+        "name": "Avalon"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1728,
+        "name": "Avensis Verso"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1729,
+        "name": "Aygo"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1730,
+        "name": "bB"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1731,
+        "name": "Brevis"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1732,
+        "name": "bZ4X"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1733,
+        "name": "C-HR"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1734,
+        "name": "Caldina"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1735,
+        "name": "Cami"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1736,
+        "name": "Camry Solara"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1737,
+        "name": "Carina"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1738,
+        "name": "Carina E"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1739,
+        "name": "Carina ED"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1740,
+        "name": "Celica"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1741,
+        "name": "Celsior"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1742,
+        "name": "Century"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1743,
+        "name": "Chaser"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1744,
+        "name": "Comfort"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1745,
+        "name": "Corolla Cross"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1746,
+        "name": "Corolla II"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1747,
+        "name": "Corolla Levin"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1748,
+        "name": "Corolla Rumion"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1749,
+        "name": "Corolla Spacio"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1750,
+        "name": "Corolla Verso"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1751,
+        "name": "Corona"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1752,
+        "name": "Corona EXiV"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1753,
+        "name": "Cressida"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1754,
+        "name": "Cresta"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1755,
+        "name": "Crown"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1756,
+        "name": "Crown Kluger"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1757,
+        "name": "Crown Majesta"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1758,
+        "name": "Cynos"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1759,
+        "name": "Duet"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1760,
+        "name": "Echo"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1761,
+        "name": "Esquire"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1762,
+        "name": "Estima"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1763,
+        "name": "FJ Cruiser"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1764,
+        "name": "Fortuner"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1765,
+        "name": "Frontlander"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1766,
+        "name": "FunCargo"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1767,
+        "name": "Gaia"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1768,
+        "name": "Grand HiAce"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1769,
+        "name": "Grand Highlander"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1770,
+        "name": "Granvia"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1771,
+        "name": "GT86"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1772,
+        "name": "Harrier"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1773,
+        "name": "HiAce"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1774,
+        "name": "Hilux Surf"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1775,
+        "name": "Ipsum"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1776,
+        "name": "iQ"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1777,
+        "name": "ISis"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1778,
+        "name": "Ist"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1779,
+        "name": "Izoa"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1780,
+        "name": "Kluger"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1781,
+        "name": "Lite Ace"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1782,
+        "name": "Mark X"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1783,
+        "name": "Mark X ZiO"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1784,
+        "name": "Matrix"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1785,
+        "name": "Model F"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1786,
+        "name": "MR-S"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1787,
+        "name": "MR2"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1788,
+        "name": "Nadia"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1789,
+        "name": "Noah"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1790,
+        "name": "Passo"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1791,
+        "name": "Passo Sette"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1792,
+        "name": "Picnic"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1793,
+        "name": "Pixis Mega"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1794,
+        "name": "Pixis Van"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1795,
+        "name": "Platz"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1796,
+        "name": "Porte"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1797,
+        "name": "Premio"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1798,
+        "name": "Previa"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1799,
+        "name": "Prius Alpha"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1800,
+        "name": "Prius c"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1801,
+        "name": "Prius v (+)"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1802,
+        "name": "ProAce"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1803,
+        "name": "ProAce City"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1804,
+        "name": "Probox"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1805,
+        "name": "Progres"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1806,
+        "name": "Pronard"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1807,
+        "name": "Ractis"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1808,
+        "name": "Raize"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1809,
+        "name": "Raum"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1810,
+        "name": "Regius"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1811,
+        "name": "Roomy"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1812,
+        "name": "Rush"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1813,
+        "name": "Sai"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1814,
+        "name": "Scepter"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1815,
+        "name": "Sequoia"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1816,
+        "name": "Sera"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1817,
+        "name": "Sienna"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1818,
+        "name": "Sienta"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1819,
+        "name": "Soarer"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1820,
+        "name": "Spade"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1821,
+        "name": "Sprinter"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1822,
+        "name": "Sprinter Carib"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1823,
+        "name": "Sprinter Marino"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1824,
+        "name": "Starlet"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1825,
+        "name": "Succeed"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1826,
+        "name": "Supra"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1827,
+        "name": "Tacoma"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1828,
+        "name": "Tank"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1829,
+        "name": "Tercel"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1830,
+        "name": "Touring HiAce"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1831,
+        "name": "Town Ace"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1832,
+        "name": "Tundra"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1833,
+        "name": "Urban Cruiser"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1834,
+        "name": "Vellfire"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1835,
+        "name": "Venza"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1836,
+        "name": "Verossa"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1837,
+        "name": "Verso"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1838,
+        "name": "Vios"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1839,
+        "name": "Vista"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1840,
+        "name": "Vitz"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1841,
+        "name": "Voxy"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1842,
+        "name": "WiLL"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1843,
+        "name": "WiLL Cypha"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1844,
+        "name": "Windom"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1845,
+        "name": "Wish"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1846,
+        "name": "Yaris"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1847,
+        "name": "Yaris Cross"
+    },
+    {
+        "car_brand_id": 167,
+        "id": 1848,
+        "name": "Yaris Verso"
+    },
+    {
+        "car_brand_id": 168,
+        "id": 1849,
+        "name": "U70 Pro"
+    },
+    {
+        "car_brand_id": 168,
+        "id": 1850,
+        "name": "U75 Plus"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1851,
+        "name": "Caravelle"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1852,
+        "name": "Golf"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1853,
+        "name": "Jetta"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1854,
+        "name": "Multivan"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1855,
+        "name": "Passat"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1856,
+        "name": "Polo"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1857,
+        "name": "Tavendor"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1858,
+        "name": "Tayron"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1859,
+        "name": "Tiguan"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1860,
+        "name": "Touareg"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1861,
+        "name": "Transporter"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1862,
+        "name": "Amarok"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1863,
+        "name": "Arteon"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1864,
+        "name": "Atlas"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1865,
+        "name": "Atlas Cross Sport"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1866,
+        "name": "Beetle"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1867,
+        "name": "Bora"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1868,
+        "name": "Caddy"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1869,
+        "name": "California"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1870,
+        "name": "Eos"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1871,
+        "name": "EuroVan"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1872,
+        "name": "Fox"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1873,
+        "name": "Golf Country"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1874,
+        "name": "Golf GTI"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1875,
+        "name": "Golf Plus"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1876,
+        "name": "Golf R"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1877,
+        "name": "ID.4"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1878,
+        "name": "ID.6"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1879,
+        "name": "ID.Buzz"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1880,
+        "name": "Lupo"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1881,
+        "name": "Passat (North America and China)"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1882,
+        "name": "Passat CC"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1883,
+        "name": "Phaeton"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1884,
+        "name": "Pointer"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1885,
+        "name": "Scirocco"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1886,
+        "name": "Sharan"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1887,
+        "name": "T-Cross"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1888,
+        "name": "T-Roc"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1889,
+        "name": "T-Roc R"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1890,
+        "name": "Taigo"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1891,
+        "name": "Talagon"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1892,
+        "name": "Taos"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1893,
+        "name": "Teramont"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1894,
+        "name": "Tharu"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1895,
+        "name": "Tharu XR"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1896,
+        "name": "Tiguan R"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1897,
+        "name": "Touran"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1898,
+        "name": "Type 1"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1899,
+        "name": "Type 2"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1900,
+        "name": "up!"
+    },
+    {
+        "car_brand_id": 169,
+        "id": 1901,
+        "name": "Vento"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1902,
+        "name": "850"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1903,
+        "name": "C30"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1904,
+        "name": "S40"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1905,
+        "name": "S60"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1906,
+        "name": "S80"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1907,
+        "name": "S90"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1908,
+        "name": "V40 Cross Country"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1909,
+        "name": "XC40"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1910,
+        "name": "XC60"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1911,
+        "name": "XC70"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1912,
+        "name": "XC90"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1913,
+        "name": "240 Series"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1914,
+        "name": "300 Series"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1915,
+        "name": "440"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1916,
+        "name": "460"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1917,
+        "name": "740"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1918,
+        "name": "760"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1919,
+        "name": "940"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1920,
+        "name": "960"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1921,
+        "name": "Laplander"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1922,
+        "name": "S60 Cross Country"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1923,
+        "name": "S70"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1924,
+        "name": "V40"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1925,
+        "name": "V50"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1926,
+        "name": "V60"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1927,
+        "name": "V60 Cross Country"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1928,
+        "name": "V70"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1929,
+        "name": "V90"
+    },
+    {
+        "car_brand_id": 170,
+        "id": 1930,
+        "name": "V90 Cross Country"
+    },
+    {
+        "car_brand_id": 171,
+        "id": 1931,
+        "name": "Corda"
+    },
+    {
+        "car_brand_id": 171,
+        "id": 1932,
+        "name": "Estina"
+    },
+    {
+        "car_brand_id": 171,
+        "id": 1933,
+        "name": "Tingo"
+    },
+    {
+        "car_brand_id": 172,
+        "id": 1934,
+        "name": "Dream"
+    },
+    {
+        "car_brand_id": 172,
+        "id": 1935,
+        "name": "Free"
+    },
+    {
+        "car_brand_id": 172,
+        "id": 1936,
+        "name": "Passion"
+    },
+    {
+        "car_brand_id": 173,
+        "id": 1937,
+        "name": "1.3"
+    },
+    {
+        "car_brand_id": 174,
+        "id": 1938,
+        "name": "05"
+    },
+    {
+        "car_brand_id": 174,
+        "id": 1939,
+        "name": "07"
+    },
+    {
+        "car_brand_id": 174,
+        "id": 1940,
+        "name": "80"
+    },
+    {
+        "car_brand_id": 174,
+        "id": 1941,
+        "name": "Coffee 01"
+    },
+    {
+        "car_brand_id": 175,
+        "id": 1942,
+        "name": "CJ"
+    },
+    {
+        "car_brand_id": 175,
+        "id": 1943,
+        "name": "MB"
+    },
+    {
+        "car_brand_id": 176,
+        "id": 1944,
+        "name": "Hongguang S"
+    },
+    {
+        "car_brand_id": 177,
+        "id": 1945,
+        "name": "X-Cross 7"
+    },
+    {
+        "car_brand_id": 177,
+        "id": 1946,
+        "name": "X-Cross 8"
+    },
+    {
+        "car_brand_id": 178,
+        "id": 1947,
+        "name": "SU7"
+    },
+    {
+        "car_brand_id": 179,
+        "id": 1948,
+        "name": "G3"
+    },
+    {
+        "car_brand_id": 179,
+        "id": 1949,
+        "name": "G9"
+    },
+    {
+        "car_brand_id": 179,
+        "id": 1950,
+        "name": "P7"
+    },
+    {
+        "car_brand_id": 180,
+        "id": 1951,
+        "name": "001"
+    },
+    {
+        "car_brand_id": 180,
+        "id": 1952,
+        "name": "007"
+    },
+    {
+        "car_brand_id": 180,
+        "id": 1953,
+        "name": "009"
+    },
+    {
+        "car_brand_id": 180,
+        "id": 1954,
+        "name": "7X"
+    },
+    {
+        "car_brand_id": 180,
+        "id": 1955,
+        "name": "Mix"
+    },
+    {
+        "car_brand_id": 180,
+        "id": 1956,
+        "name": "X"
+    },
+    {
+        "car_brand_id": 181,
+        "id": 1957,
+        "name": "Coupa"
+    },
+    {
+        "car_brand_id": 181,
+        "id": 1958,
+        "name": "T600"
+    },
+    {
+        "car_brand_id": 181,
+        "id": 1959,
+        "name": "T700"
+    },
+    {
+        "car_brand_id": 182,
+        "id": 1960,
+        "name": "Grand Tiger"
+    },
+    {
+        "car_brand_id": 182,
+        "id": 1961,
+        "name": "Landmark"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1962,
+        "name": "21 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1963,
+        "name": "24 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1964,
+        "name": "3102 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1965,
+        "name": "310221 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1966,
+        "name": "31029 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1967,
+        "name": "3110 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1968,
+        "name": "31105 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1969,
+        "name": "69"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1970,
+        "name": "Volga Siber"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1971,
+        "name": "ГАЗ 67"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1972,
+        "name": "М-20 «Победа»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1973,
+        "name": "12 ЗИМ"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1974,
+        "name": "13 «Чайка»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1975,
+        "name": "14 «Чайка»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1976,
+        "name": "2330 «Тигр»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1977,
+        "name": "31022 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1978,
+        "name": "3111 «Волга»"
+    },
+    {
+        "car_brand_id": 183,
+        "id": 1979,
+        "name": "46"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1980,
+        "name": "1102 «Таврия»"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1981,
+        "name": "1103 «Славута»"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1982,
+        "name": "1105 «Дана»"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1983,
+        "name": "965"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1984,
+        "name": "966"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1985,
+        "name": "968"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1986,
+        "name": "Chance"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1987,
+        "name": "Forza"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1988,
+        "name": "Lanos"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1989,
+        "name": "Sens"
+    },
+    {
+        "car_brand_id": 184,
+        "id": 1990,
+        "name": "Vida"
+    },
+    {
+        "car_brand_id": 185,
+        "id": 1991,
+        "name": "117"
+    },
+    {
+        "car_brand_id": 185,
+        "id": 1992,
+        "name": "4104"
+    },
+    {
+        "car_brand_id": 186,
+        "id": 1993,
+        "name": "101"
+    },
+    {
+        "car_brand_id": 186,
+        "id": 1994,
+        "name": "110"
+    },
+    {
+        "car_brand_id": 187,
+        "id": 1995,
+        "name": "2125 «Комби»"
+    },
+    {
+        "car_brand_id": 187,
+        "id": 1996,
+        "name": "2126 «Ода»"
+    },
+    {
+        "car_brand_id": 187,
+        "id": 1997,
+        "name": "21261 «Фабула»"
+    },
+    {
+        "car_brand_id": 187,
+        "id": 1998,
+        "name": "2715"
+    },
+    {
+        "car_brand_id": 187,
+        "id": 1999,
+        "name": "2717"
+    },
+    {
+        "car_brand_id": 187,
+        "id": 2000,
+        "name": "27175"
+    },
+    {
+        "car_brand_id": 187,
+        "id": 2001,
+        "name": "Москвич-412"
+    },
+    {
+        "car_brand_id": 188,
+        "id": 2002,
+        "name": "Т98"
+    },
+    {
+        "car_brand_id": 189,
+        "id": 2003,
+        "name": "969"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2004,
+        "name": "2140"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2005,
+        "name": "2141"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2006,
+        "name": "3"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2007,
+        "name": "3е"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2008,
+        "name": "401"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2009,
+        "name": "403"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2010,
+        "name": "407"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2011,
+        "name": "408"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2012,
+        "name": "412"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2013,
+        "name": "6"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2014,
+        "name": "Святогор"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2015,
+        "name": "400"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2016,
+        "name": "402"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2017,
+        "name": "423"
+    },
+    {
+        "car_brand_id": 190,
+        "id": 2018,
+        "name": "Князь Владимир"
+    },
+    {
+        "car_brand_id": 191,
+        "id": 2019,
+        "name": "С-1Л"
+    },
+    {
+        "car_brand_id": 191,
+        "id": 2020,
+        "name": "С-3Д"
+    },
+    {
+        "car_brand_id": 192,
+        "id": 2021,
+        "name": "GT & Touring"
+    },
+    {
+        "car_brand_id": 192,
+        "id": 2022,
+        "name": "Offroad"
+    },
+    {
+        "car_brand_id": 192,
+        "id": 2023,
+        "name": "Драгстер"
+    },
+    {
+        "car_brand_id": 192,
+        "id": 2024,
+        "name": "Дрифт-кар"
+    },
+    {
+        "car_brand_id": 192,
+        "id": 2025,
+        "name": "Самоделки"
+    },
+    {
+        "car_brand_id": 192,
+        "id": 2026,
+        "name": "Формула"
+    },
+    {
+        "car_brand_id": 192,
+        "id": 2027,
+        "name": "Хот-род и Кастом"
+    },
+    {
+        "car_brand_id": 193,
+        "id": 2028,
+        "name": "Aquila"
+    },
+    {
+        "car_brand_id": 193,
+        "id": 2029,
+        "name": "C10"
+    },
+    {
+        "car_brand_id": 193,
+        "id": 2030,
+        "name": "C190"
+    },
+    {
+        "car_brand_id": 193,
+        "id": 2031,
+        "name": "Road Partner"
+    },
+    {
+        "car_brand_id": 193,
+        "id": 2032,
+        "name": "Tager"
+    },
+    {
+        "car_brand_id": 193,
+        "id": 2033,
+        "name": "Vega"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2034,
+        "name": "3151"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2035,
+        "name": "3153"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2036,
+        "name": "3160"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2037,
+        "name": "3162 Simbir"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2038,
+        "name": "469"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2039,
+        "name": "Hunter"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2040,
+        "name": "Patriot"
+    },
+    {
+        "car_brand_id": 194,
+        "id": 2041,
+        "name": "Pickup"
+    }
+]
